@@ -318,48 +318,49 @@ function TimeSeriesDashboard() {
           addLiveOutput('🔄 Falling back to browser-based research algorithm...', 'info')
           
           // Use browser-based research MPS algorithm
-        setAnalysisMessage('Running browser-based research MPS...')
-        addLiveOutput('Initializing TypeScript research implementation...', 'code')
-        
-        const timeSeries = uploadedData.map(d => d.value)
-        const config: ResearchMPSConfig = {
-          ...RESEARCH_MPS_CONFIG,
-          alpha_bar: targetMiscoverage,
-          start: Math.max(50, Math.floor(timeSeries.length * 0.1))
-        }
-        
-        addLiveOutput('Building loss matrix for model comparison...', 'code')
-        addLiveOutput('Computing one-step-ahead predictions...', 'code')
-        
-        setAnalysisProgress(60)
-        addLiveOutput('Running Model Confidence Set (MCS) procedure...', 'code')
-        addLiveOutput('Applying conformal prediction framework...', 'code')
-        
-        const researchResults = runResearchMPS(timeSeries, config)
-        
-        setAnalysisProgress(80)
-        setAnalysisMessage('Processing results...')
-        addLiveOutput('Updating adaptive parameters (α_t, λ_t)...', 'code')
-        addLiveOutput('Computing miscoverage rates...', 'code')
-        
-        // Convert research results to expected format
-        mpsResult = {
-          success: true,
-          data: {
-            time_steps: researchResults.map(r => r.t),
-            mps_set_size: researchResults.map(r => r.MPS.length),
-            mcs_set_size: researchResults.map(r => r.uncal_MPS.length),
-            mps_miscoverage_rate: researchResults.map(r => r.mis_cover_rate),
-            mcs_miscoverage_rate: researchResults.map(r => r.uncal_cover_rate),
-            alpha_t_values: researchResults.map(r => r.alpha_t),
-            lambda_t_values: researchResults.map(r => r.lambda_t),
-            models: ['AR1', 'AR2', 'AR3', 'AR4', 'AR5', 'MA1', 'MA2', 'MA3', 'MA4', 'MA5'],
-            implementation: 'Research MPS (Browser TypeScript)',
-            server_execution_time: 0
+          setAnalysisMessage('Running browser-based research MPS...')
+          addLiveOutput('Initializing TypeScript research implementation...', 'code')
+          
+          const timeSeries = uploadedData.map(d => d.value)
+          const config: ResearchMPSConfig = {
+            ...RESEARCH_MPS_CONFIG,
+            alpha_bar: targetMiscoverage,
+            start: Math.max(50, Math.floor(timeSeries.length * 0.1))
           }
+          
+          addLiveOutput('Building loss matrix for model comparison...', 'code')
+          addLiveOutput('Computing one-step-ahead predictions...', 'code')
+          
+          setAnalysisProgress(60)
+          addLiveOutput('Running Model Confidence Set (MCS) procedure...', 'code')
+          addLiveOutput('Applying conformal prediction framework...', 'code')
+          
+          const researchResults = runResearchMPS(timeSeries, config)
+          
+          setAnalysisProgress(80)
+          setAnalysisMessage('Processing results...')
+          addLiveOutput('Updating adaptive parameters (α_t, λ_t)...', 'code')
+          addLiveOutput('Computing miscoverage rates...', 'code')
+          
+          // Convert research results to expected format
+          mpsResult = {
+            success: true,
+            data: {
+              time_steps: researchResults.map(r => r.t),
+              mps_set_size: researchResults.map(r => r.MPS.length),
+              mcs_set_size: researchResults.map(r => r.uncal_MPS.length),
+              mps_miscoverage_rate: researchResults.map(r => r.mis_cover_rate),
+              mcs_miscoverage_rate: researchResults.map(r => r.uncal_cover_rate),
+              alpha_t_values: researchResults.map(r => r.alpha_t),
+              lambda_t_values: researchResults.map(r => r.lambda_t),
+              models: ['AR1', 'AR2', 'AR3', 'AR4', 'AR5', 'MA1', 'MA2', 'MA3', 'MA4', 'MA5'],
+              implementation: 'Research MPS (Browser TypeScript)',
+              server_execution_time: 0
+            }
+          }
+          
+          addLiveOutput('✅ Browser-based research algorithm completed', 'success')
         }
-        
-        addLiveOutput('✅ Browser-based research algorithm completed', 'success')
       }
       
       // Validate results
