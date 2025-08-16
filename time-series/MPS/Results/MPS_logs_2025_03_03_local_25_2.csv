@@ -1,0 +1,1052 @@
+t,MPS,uncal_MPS,mis_cover_rate,uncal_cover_rate,alpha_t,lambda_t,beta_t
+0,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,960.0,0.9500000000000001
+1,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,920.0,0.9500000000000001
+2,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,880.0,0.75
+3,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,840.0,0.9500000000000001
+4,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,800.0,0.8
+5,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,760.0,0.8500000000000001
+6,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,720.0,0.2
+7,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,680.0,0.9500000000000001
+8,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,640.0,0.8500000000000001
+9,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,600.0,0.9500000000000001
+10,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,560.0,0.9
+11,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,520.0,0.35000000000000003
+12,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.75
+13,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.75
+14,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.9
+15,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.8500000000000001
+16,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.9500000000000001
+17,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.9
+18,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.8
+19,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.65
+20,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9500000000000001
+21,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+22,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+23,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.25
+24,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.2
+25,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.9500000000000001
+26,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+27,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.8500000000000001
+28,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.0
+29,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.55
+30,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.6000000000000001
+31,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8
+32,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.6000000000000001
+33,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+34,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+35,['mod2' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.9500000000000001
+36,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.8
+37,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+38,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.30000000000000004
+39,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9
+40,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.9,160.0,0.9
+41,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+42,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+43,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+44,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.1,0.0,0.9
+45,['mod2' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.75,-40.0,0.35000000000000003
+46,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.75
+47,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.30000000000000004
+48,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.7000000000000001
+49,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,0.0,0.9500000000000001
+50,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.65,160.0,0.65
+51,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.30000000000000004
+52,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+53,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+54,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.55,200.0,0.9500000000000001
+55,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,160.0,0.2
+56,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.55
+57,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+58,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.8
+59,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,0.0,0.8500000000000001
+60,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.8
+61,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+62,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.35000000000000003
+63,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+64,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8
+65,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.8
+66,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+67,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,80.0,0.55
+68,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8
+69,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,0.0,0.9500000000000001
+70,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.7000000000000001
+71,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.75
+72,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,80.0,0.6000000000000001
+73,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.15,240.0,0.7000000000000001
+74,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.15000000000000002
+75,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.75
+76,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+77,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,80.0,0.6000000000000001
+78,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.2
+79,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,0.0,0.7000000000000001
+80,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.75
+81,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.7000000000000001
+82,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.2
+83,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+84,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+85,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.7000000000000001
+86,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.75
+87,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,80.0,0.6000000000000001
+88,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,40.0,0.75
+89,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.6000000000000001
+90,['mod2' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.45
+91,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.65
+92,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.8500000000000001
+93,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,40.0,0.5
+94,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.75
+95,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.9500000000000001
+96,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.7000000000000001
+97,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.6000000000000001
+98,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+99,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+100,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.7000000000000001
+101,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+102,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+103,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+104,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+105,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.65,160.0,0.6000000000000001
+106,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.6000000000000001
+107,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.45
+108,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+109,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.25
+110,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.9500000000000001
+111,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.65
+112,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+113,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.9500000000000001
+114,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+115,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.65
+116,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.65
+117,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.30000000000000004
+118,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.45
+119,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+120,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.5
+121,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+122,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.6000000000000001
+123,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.05
+124,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,200.0,0.55
+125,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,160.0,0.65
+126,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+127,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.6000000000000001
+128,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.45
+129,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.8
+130,['mod2' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.65
+131,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.75
+132,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+133,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,40.0,0.65
+134,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.05
+135,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.9500000000000001
+136,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.65
+137,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.1,280.0,0.6000000000000001
+138,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.1
+139,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9500000000000001
+140,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.55
+141,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.75
+142,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.0
+143,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.45
+144,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.55
+145,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9500000000000001
+146,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.6000000000000001
+147,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.6000000000000001
+148,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.6000000000000001
+149,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.45
+150,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.6000000000000001
+151,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.55
+152,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.6000000000000001
+153,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.5
+154,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+155,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.65,160.0,0.6000000000000001
+156,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.05
+157,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.45
+158,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.7000000000000001
+159,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,200.0,0.05
+160,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.75
+161,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+162,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.4
+163,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+164,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+165,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.4
+166,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.75
+167,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+168,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+169,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+170,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.45
+171,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.9500000000000001
+172,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.05
+173,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+174,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.4
+175,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.7000000000000001
+176,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.65
+177,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.45
+178,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+179,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+180,['mod2' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.65,160.0,0.65
+181,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.0
+182,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8
+183,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+184,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+185,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.65,160.0,0.9500000000000001
+186,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.65
+187,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.0
+188,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.6000000000000001
+189,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.6000000000000001
+190,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,360.0,0.9500000000000001
+191,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.0
+192,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.65
+193,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,440.0,0.35000000000000003
+194,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.0
+195,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.55
+196,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.5
+197,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.55
+198,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.7000000000000001
+199,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9500000000000001
+200,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.45
+201,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.45
+202,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+203,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+204,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.6000000000000001
+205,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.45
+206,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+207,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.7000000000000001
+208,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.0
+209,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.5
+210,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.7000000000000001
+211,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+212,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8
+213,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+214,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,200.0,0.75
+215,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.0
+216,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+217,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+218,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+219,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+220,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.9500000000000001
+221,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+222,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+223,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8
+224,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9
+225,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.9,160.0,0.4
+226,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.8500000000000001
+227,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,480.0,0.05
+228,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.05
+229,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.9500000000000001
+230,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.8
+231,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,520.0,0.8500000000000001
+232,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.05
+233,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.9500000000000001
+234,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.5
+235,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,560.0,0.6000000000000001
+236,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,520.0,0.05
+237,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.7000000000000001
+238,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,440.0,0.7000000000000001
+239,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,400.0,0.05
+240,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.7000000000000001
+241,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.7000000000000001
+242,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,480.0,0.7000000000000001
+243,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.05
+244,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,600.0,0.9500000000000001
+245,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,760.0,0.05
+246,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,720.0,0.05
+247,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,680.0,0.65
+248,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,640.0,0.6000000000000001
+249,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,600.0,0.8
+250,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,560.0,0.9500000000000001
+251,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.1,720.0,0.7000000000000001
+252,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,680.0,0.05
+253,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,640.0,0.8
+254,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,600.0,0.75
+255,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,560.0,0.65
+256,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,520.0,0.9500000000000001
+257,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,480.0,0.05
+258,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.6000000000000001
+259,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,400.0,0.7000000000000001
+260,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,360.0,0.65
+261,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.5
+262,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,480.0,0.7000000000000001
+263,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,440.0,0.05
+264,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,400.0,0.8500000000000001
+265,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.9
+266,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,320.0,0.9500000000000001
+267,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.75
+268,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.55
+269,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9
+270,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,160.0,0.8
+271,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.6000000000000001
+272,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.8
+273,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.35000000000000003
+274,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.55
+275,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.9,160.0,0.5
+276,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,120.0,0.8500000000000001
+277,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.8500000000000001
+278,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.0
+279,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9500000000000001
+280,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.7000000000000001
+281,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.7000000000000001
+282,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9
+283,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+284,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.4,0.0,0.9500000000000001
+285,['mod2' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,160.0,0.45
+286,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.1,120.0,0.05
+287,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.05
+288,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.05
+289,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,200.0,0.65
+290,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.5
+291,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.9500000000000001
+292,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,80.0,0.9500000000000001
+293,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.45,40.0,0.9
+294,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.4,0.0,0.6000000000000001
+295,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,160.0,0.5
+296,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.6000000000000001
+297,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.35,80.0,0.55
+298,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.25,40.0,0.9500000000000001
+299,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.45,200.0,0.6000000000000001
+300,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.4
+301,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.4
+302,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.1,280.0,0.5
+303,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.05
+304,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,200.0,0.45
+305,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.65
+306,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,120.0,0.9500000000000001
+307,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.65
+308,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.5
+309,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.6000000000000001
+310,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,160.0,0.9500000000000001
+311,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.65
+312,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.65
+313,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.9500000000000001
+314,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+315,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.55
+316,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+317,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.5
+318,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+319,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+320,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,160.0,0.9500000000000001
+321,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+322,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.5
+323,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.5
+324,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+325,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,160.0,0.65
+326,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,120.0,0.7000000000000001
+327,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.45
+328,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.25,40.0,0.5
+329,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.5
+330,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.8,-40.0,0.65
+331,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+332,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+333,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.3,40.0,0.55
+334,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.35,0.0,0.45
+335,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.8,160.0,0.5
+336,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+337,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.25,80.0,0.75
+338,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+339,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.8500000000000001
+340,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.45
+341,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.8
+342,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.45
+343,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+344,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.8
+345,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.8
+346,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+347,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,80.0,0.75
+348,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.4
+349,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.55
+350,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.9500000000000001
+351,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8
+352,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.55
+353,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+354,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.45
+355,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.55
+356,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8
+357,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+358,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.25,240.0,0.9500000000000001
+359,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,200.0,0.1
+360,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.05
+361,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+362,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.4
+363,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,40.0,0.75
+364,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.05
+365,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.75,160.0,0.9500000000000001
+366,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.1
+367,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.1
+368,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.7000000000000001
+369,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.75
+370,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.7000000000000001
+371,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+372,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+373,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.8
+374,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,200.0,0.1
+375,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.15000000000000002
+376,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.4
+377,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+378,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8
+379,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.3,0.0,0.9500000000000001
+380,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.75
+381,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.75
+382,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+383,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+384,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.3,0.0,0.65
+385,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.9500000000000001
+386,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,120.0,0.65
+387,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.1
+388,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.1
+389,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.8500000000000001
+390,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9500000000000001
+391,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.30000000000000004
+392,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+393,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+394,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+395,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.9,-40.0,0.8
+396,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.9500000000000001
+397,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.0
+398,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.9500000000000001
+399,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+400,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.8500000000000001
+401,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+402,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+403,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,40.0,0.8
+404,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.1
+405,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.85,160.0,0.9
+406,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,120.0,0.05
+407,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,280.0,0.8500000000000001
+408,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,240.0,0.0
+409,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.30000000000000004
+410,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9
+411,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+412,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+413,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+414,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.2,200.0,0.30000000000000004
+415,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,160.0,0.15000000000000002
+416,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+417,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.9500000000000001
+418,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.45
+419,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.25
+420,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.2
+421,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.75
+422,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,80.0,0.9500000000000001
+423,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.05
+424,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+425,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.25
+426,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+427,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.8
+428,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+429,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+430,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.9,-40.0,0.2
+431,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.9500000000000001
+432,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.15000000000000002
+433,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.9500000000000001
+434,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.8500000000000001
+435,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.8
+436,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.30000000000000004
+437,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9
+438,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.25
+439,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8
+440,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.8,-40.0,0.30000000000000004
+441,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.95,120.0,0.8500000000000001
+442,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.8
+443,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.8500000000000001
+444,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+445,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.2
+446,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.9500000000000001
+447,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,80.0,0.9500000000000001
+448,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,240.0,0.8500000000000001
+449,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,200.0,0.1
+450,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9500000000000001
+451,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+452,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.2
+453,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+454,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+455,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.25
+456,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.9500000000000001
+457,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.15000000000000002
+458,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+459,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,200.0,0.75
+460,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.05
+461,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,120.0,0.9500000000000001
+462,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.1
+463,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.4
+464,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+465,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.4
+466,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.95,120.0,0.8
+467,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,80.0,0.15000000000000002
+468,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.05
+469,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.8
+470,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.85,160.0,0.9
+471,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+472,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,80.0,0.8
+473,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.05
+474,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,400.0,0.0
+475,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.0
+476,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,520.0,0.45
+477,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.0
+478,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.2
+479,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.9
+480,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,560.0,0.35000000000000003
+481,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,520.0,0.0
+482,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.25
+483,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.4
+484,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.8500000000000001
+485,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.9500000000000001
+486,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.8500000000000001
+487,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,280.0,0.9
+488,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.1
+489,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.30000000000000004
+490,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.65
+491,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+492,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+493,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.5
+494,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+495,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.8500000000000001
+496,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+497,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,80.0,0.9
+498,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.05
+499,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9
+500,['mod2' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.9,160.0,0.8500000000000001
+501,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+502,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.45
+503,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9
+504,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+505,['mod2' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.9,-40.0,0.9
+506,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.9500000000000001
+507,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,80.0,0.9500000000000001
+508,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8
+509,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.75
+510,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,160.0,0.9
+511,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.35000000000000003
+512,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.05
+513,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.8500000000000001
+514,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,400.0,0.4
+515,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.1
+516,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.8
+517,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.8
+518,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.8500000000000001
+519,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9500000000000001
+520,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.9500000000000001
+521,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+522,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+523,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.45
+524,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+525,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.9,160.0,0.8
+526,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.05
+527,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9
+528,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+529,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+530,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.8500000000000001
+531,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+532,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.4
+533,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8
+534,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8
+535,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.8,-40.0,0.75
+536,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+537,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.35000000000000003
+538,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.25
+539,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+540,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.9500000000000001
+541,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.7000000000000001
+542,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.35000000000000003
+543,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+544,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+545,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.45
+546,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+547,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+548,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+549,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.35000000000000003
+550,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.8,160.0,0.30000000000000004
+551,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+552,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+553,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.4
+554,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+555,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.9500000000000001
+556,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.9500000000000001
+557,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,80.0,0.9500000000000001
+558,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.65
+559,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+560,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.7,160.0,0.6000000000000001
+561,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.15000000000000002
+562,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+563,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+564,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+565,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.7000000000000001
+566,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.75
+567,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+568,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+569,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.1,0.0,0.9
+570,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.85,-40.0,0.1
+571,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+572,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.65
+573,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+574,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,200.0,0.9500000000000001
+575,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,160.0,0.0
+576,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,120.0,0.35000000000000003
+577,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.35000000000000003
+578,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+579,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+580,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.9500000000000001
+581,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.75
+582,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.05
+583,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.9500000000000001
+584,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.55
+585,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.7000000000000001
+586,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.05,320.0,0.75
+587,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.05
+588,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.75
+589,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,200.0,0.8
+590,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,360.0,0.05
+591,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.05
+592,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.15000000000000002
+593,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.25
+594,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.7000000000000001
+595,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,160.0,0.8
+596,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.2
+597,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+598,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.1,40.0,0.9500000000000001
+599,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.25,0.0,0.25
+600,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.8,-40.0,0.65
+601,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+602,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.1
+603,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,40.0,0.9500000000000001
+604,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.15000000000000002
+605,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.65,-40.0,0.9500000000000001
+606,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.95,120.0,0.75
+607,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.8
+608,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.8
+609,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.1,0.0,0.7000000000000001
+610,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.7,-40.0,0.8500000000000001
+611,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.95,120.0,0.8500000000000001
+612,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.0
+613,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.75
+614,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.8500000000000001
+615,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.8,160.0,0.8
+616,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.1
+617,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,480.0,0.0
+618,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,440.0,0.05
+619,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.1
+620,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,560.0,0.9
+621,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,520.0,0.05
+622,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,480.0,0.9
+623,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,440.0,0.8500000000000001
+624,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,600.0,0.2
+625,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,560.0,0.05
+626,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,720.0,0.9
+627,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,680.0,0.05
+628,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,640.0,0.9
+629,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,600.0,0.9
+630,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,760.0,0.9500000000000001
+631,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,720.0,0.05
+632,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,680.0,0.8
+633,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,840.0,0.15000000000000002
+634,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,800.0,0.1
+635,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,760.0,0.9
+636,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,720.0,0.9500000000000001
+637,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,680.0,0.9500000000000001
+638,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,640.0,0.1
+639,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,600.0,0.1
+640,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,560.0,0.8500000000000001
+641,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,520.0,0.8
+642,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,680.0,0.8500000000000001
+643,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,640.0,0.15000000000000002
+644,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,600.0,0.9500000000000001
+645,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,560.0,0.1
+646,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,520.0,0.9500000000000001
+647,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,480.0,0.1
+648,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,440.0,0.1
+649,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,400.0,0.9500000000000001
+650,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,360.0,0.9500000000000001
+651,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,520.0,0.9500000000000001
+652,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,480.0,0.1
+653,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,440.0,0.9500000000000001
+654,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,600.0,0.1
+655,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,560.0,0.0
+656,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,720.0,0.9500000000000001
+657,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,680.0,0.05
+658,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,840.0,0.9500000000000001
+659,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,800.0,0.05
+660,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,760.0,0.9500000000000001
+661,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,720.0,0.9500000000000001
+662,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,880.0,0.9
+663,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,840.0,0.05
+664,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1000.0,0.9
+665,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,960.0,0.1
+666,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,920.0,0.15000000000000002
+667,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,880.0,0.9500000000000001
+668,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,840.0,0.9500000000000001
+669,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1000.0,0.1
+670,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1160.0,0.05
+671,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,1120.0,0.05
+672,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,1080.0,0.9
+673,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,1040.0,0.15000000000000002
+674,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,1000.0,0.8500000000000001
+675,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,960.0,0.9
+676,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,920.0,0.2
+677,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,880.0,0.9
+678,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1040.0,0.9
+679,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,1000.0,0.05
+680,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,960.0,0.9500000000000001
+681,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,920.0,0.2
+682,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,1080.0,0.9500000000000001
+683,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,1040.0,0.05
+684,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,1000.0,0.15000000000000002
+685,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1160.0,0.9
+686,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,1120.0,0.0
+687,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,1080.0,0.15000000000000002
+688,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,1040.0,0.2
+689,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,1000.0,0.9500000000000001
+690,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,960.0,0.1
+691,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,920.0,0.9500000000000001
+692,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,880.0,0.9500000000000001
+693,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,840.0,0.9
+694,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,1000.0,0.9
+695,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,960.0,0.0
+696,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,920.0,0.9
+697,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,880.0,0.8500000000000001
+698,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,840.0,0.1
+699,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,800.0,0.9
+700,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,760.0,0.75
+701,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,720.0,0.2
+702,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,680.0,0.2
+703,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,640.0,0.15000000000000002
+704,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,600.0,0.9
+705,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,560.0,0.8500000000000001
+706,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,520.0,0.15000000000000002
+707,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,480.0,0.1
+708,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.9500000000000001
+709,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.2
+710,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,360.0,0.8
+711,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,320.0,0.8
+712,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.2
+713,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.8
+714,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,200.0,0.25
+715,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.8500000000000001
+716,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,120.0,0.8500000000000001
+717,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.9
+718,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+719,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+720,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.8,-40.0,0.9500000000000001
+721,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.95,120.0,0.9
+722,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.15000000000000002
+723,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.9500000000000001
+724,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9
+725,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.85,160.0,0.8500000000000001
+726,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,320.0,0.8
+727,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,280.0,0.0
+728,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.25
+729,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.25
+730,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,160.0,0.8500000000000001
+731,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+732,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+733,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.2
+734,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+735,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.75
+736,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+737,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+738,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+739,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.8500000000000001
+740,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.8500000000000001
+741,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+742,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.75
+743,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.8500000000000001
+744,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,0.0,0.9
+745,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.8,-40.0,0.15000000000000002
+746,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.95,120.0,0.9500000000000001
+747,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,80.0,0.8
+748,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.2
+749,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.25
+750,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.9,160.0,0.9
+751,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,320.0,0.2
+752,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,480.0,0.05
+753,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,440.0,0.0
+754,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,400.0,0.9500000000000001
+755,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.2
+756,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,320.0,0.8500000000000001
+757,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.8500000000000001
+758,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.8500000000000001
+759,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.2
+760,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,160.0,0.8500000000000001
+761,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9
+762,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.8500000000000001
+763,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,40.0,0.7000000000000001
+764,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.15000000000000002
+765,['mod2' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.85,160.0,0.9500000000000001
+766,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.25
+767,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+768,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,40.0,0.9
+769,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.6000000000000001
+770,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.9,160.0,0.9500000000000001
+771,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,120.0,0.6000000000000001
+772,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,280.0,0.15000000000000002
+773,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,240.0,0.05
+774,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,200.0,0.8500000000000001
+775,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,160.0,0.7000000000000001
+776,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,120.0,0.1
+777,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.15000000000000002
+778,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+779,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.8
+780,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.7,-40.0,0.75
+781,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.95,120.0,0.55
+782,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.8
+783,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,40.0,0.8
+784,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.15000000000000002
+785,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.8,160.0,0.2
+786,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.6000000000000001
+787,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.65
+788,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.05
+789,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.8
+790,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.30000000000000004
+791,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+792,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+793,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,40.0,0.75
+794,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.25
+795,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.8,-40.0,0.2
+796,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+797,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8
+798,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+799,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,200.0,0.65
+800,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.05
+801,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.9500000000000001
+802,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+803,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+804,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+805,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.8,160.0,0.75
+806,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+807,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+808,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,240.0,0.7000000000000001
+809,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.1
+810,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.30000000000000004
+811,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+812,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+813,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.05,240.0,0.7000000000000001
+814,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.05
+815,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,360.0,0.9500000000000001
+816,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,520.0,0.0
+817,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,480.0,0.0
+818,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,440.0,0.6000000000000001
+819,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.9500000000000001
+820,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.30000000000000004
+821,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,320.0,0.15000000000000002
+822,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,480.0,0.05
+823,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,440.0,0.05
+824,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,400.0,0.30000000000000004
+825,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,360.0,0.7000000000000001
+826,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,320.0,0.75
+827,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,280.0,0.9500000000000001
+828,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,240.0,0.7000000000000001
+829,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,200.0,0.35000000000000003
+830,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.1
+831,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.75
+832,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.25
+833,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+834,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.75
+835,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.65,-40.0,0.7000000000000001
+836,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.95,120.0,0.65
+837,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+838,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.35000000000000003
+839,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+840,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.7,160.0,0.30000000000000004
+841,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+842,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+843,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.75
+844,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,0.0,0.75
+845,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.1
+846,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,120.0,0.7000000000000001
+847,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+848,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+849,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+850,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.7000000000000001
+851,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+852,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8
+853,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.25
+854,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.25
+855,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.7,160.0,0.8
+856,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,120.0,0.35000000000000003
+857,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.1
+858,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+859,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+860,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.7,160.0,0.7000000000000001
+861,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,120.0,0.4
+862,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.05
+863,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.30000000000000004
+864,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,0.0,0.65
+865,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.7,160.0,0.2
+866,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.25
+867,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+868,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.75
+869,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8
+870,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.2
+871,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.15000000000000002
+872,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+873,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+874,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+875,['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.65,-40.0,0.7000000000000001
+876,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.95,120.0,0.8
+877,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.2
+878,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.55
+879,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.8
+880,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.30000000000000004
+881,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.55
+882,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.65
+883,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.65
+884,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,0.0,0.7000000000000001
+885,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.8,-40.0,0.8
+886,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.8
+887,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.8
+888,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,240.0,0.2
+889,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,200.0,0.9500000000000001
+890,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.25
+891,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,120.0,0.55
+892,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+893,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+894,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,0.0,0.9500000000000001
+895,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.75,160.0,0.2
+896,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.1
+897,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,80.0,0.25
+898,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.2
+899,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.75
+900,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.9500000000000001
+901,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.8
+902,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8500000000000001
+903,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.2
+904,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.35000000000000003
+905,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.8
+906,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.7000000000000001
+907,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.75
+908,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,40.0,0.9500000000000001
+909,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.15000000000000002
+910,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.75,160.0,0.4
+911,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.8500000000000001
+912,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.8
+913,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.75
+914,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.30000000000000004
+915,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.8,160.0,0.9500000000000001
+916,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.75
+917,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,1,0.05,280.0,0.9500000000000001
+918,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,240.0,0.0
+919,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,200.0,0.15000000000000002
+920,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,160.0,0.9500000000000001
+921,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.2
+922,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.8
+923,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.30000000000000004
+924,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8
+925,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.7,-40.0,0.75
+926,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.6000000000000001
+927,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.25
+928,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+929,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,0.0,0.9500000000000001
+930,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.55,160.0,0.4
+931,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,120.0,0.45
+932,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.15000000000000002
+933,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+934,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.75
+935,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,1,0.7,160.0,0.9500000000000001
+936,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,120.0,0.2
+937,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.1
+938,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.65
+939,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.65
+940,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.65,160.0,0.65
+941,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.15000000000000002
+942,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+943,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.4
+944,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,1,0.05,0.0,0.25
+945,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.75,-40.0,0.15000000000000002
+946,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.7000000000000001
+947,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,80.0,0.7000000000000001
+948,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.65
+949,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.2
+950,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.75,160.0,0.65
+951,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],0,0,0.05,120.0,0.65
+952,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+953,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.30000000000000004
+954,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+955,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7'],1,0,0.8,160.0,0.8
+956,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.8
+957,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,80.0,0.35000000000000003
+958,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.15000000000000002
+959,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.35000000000000003
+960,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.4
+961,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.25
+962,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+963,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.35000000000000003
+964,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.8500000000000001
+965,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.7,160.0,0.9500000000000001
+966,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+967,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.8
+968,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.7000000000000001
+969,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.75
+970,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.8,160.0,0.9500000000000001
+971,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.4
+972,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.25
+973,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,40.0,0.75
+974,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.2
+975,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.55,160.0,0.30000000000000004
+976,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.35000000000000003
+977,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,80.0,0.75
+978,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.25
+979,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+980,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.75,-40.0,0.25
+981,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+982,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.7000000000000001
+983,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.75
+984,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.7000000000000001
+985,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.6,-40.0,0.6000000000000001
+986,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.65
+987,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,80.0,0.9500000000000001
+988,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+989,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod6' 'mod7'],0,0,0.05,0.0,0.9500000000000001
+990,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.65,160.0,0.9500000000000001
+991,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.55
+992,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+993,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.30000000000000004
+994,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+995,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.6,-40.0,0.5
+996,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.9500000000000001
+997,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.30000000000000004
+998,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+999,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+1000,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.65,160.0,0.55
+1001,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.25
+1002,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.15000000000000002
+1003,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.1,40.0,0.4
+1004,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.6000000000000001
+1005,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.6,-40.0,0.55
+1006,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,120.0,0.6000000000000001
+1007,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.4
+1008,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+1009,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.4
+1010,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.6,160.0,0.55
+1011,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.30000000000000004
+1012,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.55
+1013,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.35000000000000003
+1014,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,0.0,0.35000000000000003
+1015,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.55,160.0,0.25
+1016,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.4
+1017,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.55
+1018,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.1,40.0,0.9500000000000001
+1019,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.65
+1020,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.75,160.0,0.25
+1021,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,1,0.05,120.0,0.6000000000000001
+1022,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.30000000000000004
+1023,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.30000000000000004
+1024,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,1,0.05,0.0,0.65
+1025,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.6,-40.0,0.2
+1026,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.95,-80.0,0.9500000000000001
+1027,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.95,80.0,0.9500000000000001
+1028,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.55
+1029,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.9500000000000001
+1030,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.5,160.0,0.65
+1031,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.30000000000000004
+1032,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.65
+1033,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.9500000000000001
+1034,['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],1,0,0.2,200.0,0.5
+1035,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,160.0,0.25
+1036,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,120.0,0.5
+1037,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.25
+1038,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.2
+1039,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,0.0,0.4
+1040,['mod2'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.65,160.0,0.55
+1041,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.4
+1042,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,80.0,0.9500000000000001
+1043,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.05,40.0,0.15000000000000002
+1044,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,0.0,0.25
+1045,['mod2' 'mod3' 'mod6' 'mod7'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,1,0.55,160.0,0.9500000000000001
+1046,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,120.0,0.25
+1047,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,80.0,0.35000000000000003
+1048,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],0,0,0.05,40.0,0.6000000000000001
+1049,['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],['mod2' 'mod3' 'mod4' 'mod5' 'mod6' 'mod7' 'mod8' 'mod9'],0,0,0.15,0.0,0.55
+1050,['mod2'],['mod2' 'mod3' 'mod5' 'mod6' 'mod7' 'mod9'],1,0,0.6,160.0,0.2

@@ -1,0 +1,1128 @@
+t,MPS,uncal_MPS,mis_cover_rate,uncal_cover_rate,alpha_t,lambda_t,beta_t
+0,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,960.0,0.0
+1,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,920.0,0.7000000000000001
+2,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,880.0,0.75
+3,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,840.0,0.75
+4,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,800.0,0.7000000000000001
+5,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,760.0,0.75
+6,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.7000000000000001
+7,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,880.0,0.6000000000000001
+8,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,840.0,0.05
+9,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,800.0,0.7000000000000001
+10,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,760.0,0.7000000000000001
+11,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.7000000000000001
+12,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,680.0,0.65
+13,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.65
+14,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.65
+15,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,760.0,0.55
+16,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.0
+17,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,880.0,0.55
+18,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1040.0,0.0
+19,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1000.0,0.0
+20,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,960.0,0.7000000000000001
+21,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1120.0,0.65
+22,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1080.0,0.0
+23,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1040.0,0.7000000000000001
+24,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1000.0,0.75
+25,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,960.0,0.6000000000000001
+26,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1120.0,0.7000000000000001
+27,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1080.0,0.05
+28,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1040.0,0.7000000000000001
+29,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1000.0,0.7000000000000001
+30,['model00' 'model1' 'model2' 'model3' 'TAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.45,960.0,0.55
+31,['model00' 'model1' 'model2' 'model3' 'TAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,0,0.45,1120.0,0.55
+32,['model00' 'model1' 'TAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,0,0.4,1280.0,0.45
+33,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1440.0,0.35000000000000003
+34,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1400.0,0.0
+35,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1560.0,0.55
+36,['model00' 'model1' 'model2' 'model3' 'TAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.3,1520.0,0.05
+37,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.6000000000000001
+38,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.25,1840.0,0.0
+39,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.3,1800.0,0.0
+40,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.3,1960.0,0.9500000000000001
+41,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.05
+42,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.1,2080.0,0.9500000000000001
+43,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+44,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.30000000000000004
+45,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.35000000000000003
+46,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.65
+47,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.5
+48,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9500000000000001
+49,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.2,1800.0,0.4
+50,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+51,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.75
+52,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.4
+53,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.35000000000000003
+54,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.45
+55,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.8
+56,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.05
+57,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.05
+58,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9500000000000001
+59,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'LSTM'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.9500000000000001
+60,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.0
+61,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9500000000000001
+62,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.4
+63,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+64,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.45
+65,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.6000000000000001
+66,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.35000000000000003
+67,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+68,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.9500000000000001
+69,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.65
+70,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.05
+71,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+72,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.5
+73,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.45
+74,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.35000000000000003
+75,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.5
+76,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.05
+77,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+78,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.9500000000000001
+79,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.7000000000000001
+80,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9500000000000001
+81,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.2,1920.0,0.5
+82,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.45
+83,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.25,2040.0,0.45
+84,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+85,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.5
+86,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9500000000000001
+87,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.35000000000000003
+88,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.25,1840.0,0.5
+89,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2000.0,0.25
+90,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.0
+91,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+92,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.30000000000000004
+93,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.05
+94,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+95,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.05
+96,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.7000000000000001
+97,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.2,1880.0,0.30000000000000004
+98,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1840.0,0.30000000000000004
+99,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.35000000000000003
+100,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+101,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.35000000000000003
+102,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.35000000000000003
+103,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+104,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.35000000000000003
+105,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.30000000000000004
+106,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.75
+107,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.35000000000000003
+108,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.05
+109,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.75
+110,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.7000000000000001
+111,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.1,1920.0,0.75
+112,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.5
+113,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.7000000000000001
+114,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.65
+115,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.65
+116,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+117,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.65
+118,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.7000000000000001
+119,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.65
+120,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.75
+121,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.75
+122,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.45
+123,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.65
+124,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.7000000000000001
+125,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+126,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.35000000000000003
+127,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.0
+128,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+129,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+130,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.9500000000000001
+131,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+132,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+133,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9
+134,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.35000000000000003
+135,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.05
+136,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.65
+137,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.05
+138,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.9
+139,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+140,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+141,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9
+142,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1880.0,0.35000000000000003
+143,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.35000000000000003
+144,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+145,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9
+146,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.9500000000000001
+147,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+148,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.8
+149,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.9
+150,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9
+151,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.30000000000000004
+152,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.9500000000000001
+153,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+154,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+155,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+156,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.2,1920.0,0.9
+157,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.9
+158,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+159,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.0
+160,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.9500000000000001
+161,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.0
+162,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2080.0,0.0
+163,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.9500000000000001
+164,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.8500000000000001
+165,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.8
+166,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.30000000000000004
+167,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.2,2080.0,0.9500000000000001
+168,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.05
+169,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.9
+170,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9500000000000001
+171,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.8
+172,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.2
+173,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+174,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+175,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.25
+176,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.15,1920.0,0.9
+177,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.6000000000000001
+178,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+179,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.25
+180,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+181,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2120.0,0.7000000000000001
+182,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.05
+183,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2040.0,0.8500000000000001
+184,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.30000000000000004
+185,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9500000000000001
+186,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.2
+187,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+188,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.9
+189,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.9
+190,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+191,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.8500000000000001
+192,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2080.0,0.0
+193,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.30000000000000004
+194,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.8500000000000001
+195,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.2
+196,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.0
+197,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+198,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.30000000000000004
+199,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.9
+200,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.8500000000000001
+201,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.0
+202,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.15,1880.0,0.05
+203,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.15,2040.0,0.75
+204,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.2
+205,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.05
+206,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.15,1920.0,0.8500000000000001
+207,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.8500000000000001
+208,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.0
+209,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.75
+210,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.0
+211,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.25
+212,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.8500000000000001
+213,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.15,2040.0,0.8500000000000001
+214,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+215,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+216,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.30000000000000004
+217,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.8500000000000001
+218,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.2
+219,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.7000000000000001
+220,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.15,1760.0,0.8500000000000001
+221,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.75
+222,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1680.0,0.75
+223,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.8
+224,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.8
+225,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.25
+226,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1720.0,0.8
+227,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+228,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.1,1840.0,0.7000000000000001
+229,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.0
+230,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.8
+231,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1720.0,0.2
+232,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1680.0,0.15000000000000002
+233,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.8500000000000001
+234,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9500000000000001
+235,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1560.0,0.7000000000000001
+236,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.7000000000000001
+237,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.9500000000000001
+238,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.0
+239,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.7000000000000001
+240,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.8
+241,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.8
+242,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.8
+243,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.0
+244,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.25
+245,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.75
+246,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.0
+247,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.7000000000000001
+248,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1840.0,0.4
+249,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.0
+250,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.75
+251,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.8
+252,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.65
+253,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.30000000000000004
+254,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.75
+255,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+256,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.8
+257,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.30000000000000004
+258,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.7000000000000001
+259,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.9500000000000001
+260,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1960.0,0.0
+261,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.0
+262,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2080.0,0.0
+263,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+264,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.9500000000000001
+265,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.0
+266,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.0
+267,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.35000000000000003
+268,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.65
+269,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.9500000000000001
+270,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+271,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.25
+272,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.9500000000000001
+273,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.7000000000000001
+274,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.9500000000000001
+275,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.9500000000000001
+276,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9500000000000001
+277,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1680.0,0.9500000000000001
+278,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.1,1640.0,0.9500000000000001
+279,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.30000000000000004
+280,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.45
+281,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.0
+282,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.0
+283,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2040.0,0.0
+284,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+285,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.9500000000000001
+286,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.7000000000000001
+287,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.65
+288,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.9500000000000001
+289,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2000.0,0.9500000000000001
+290,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+291,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.1,2120.0,0.15000000000000002
+292,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2080.0,0.0
+293,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.7000000000000001
+294,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.9500000000000001
+295,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.2
+296,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.8500000000000001
+297,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.5
+298,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.9500000000000001
+299,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.0
+300,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.9500000000000001
+301,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.9500000000000001
+302,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.75
+303,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.25
+304,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.25
+305,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+306,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.30000000000000004
+307,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.0
+308,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.9500000000000001
+309,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+310,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.35000000000000003
+311,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.75
+312,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.2
+313,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+314,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+315,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+316,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.9500000000000001
+317,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.15000000000000002
+318,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.9500000000000001
+319,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2000.0,0.6000000000000001
+320,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.05
+321,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.9500000000000001
+322,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+323,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9
+324,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.9500000000000001
+325,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+326,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.35000000000000003
+327,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.6000000000000001
+328,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.2
+329,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.9500000000000001
+330,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9
+331,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.9500000000000001
+332,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1880.0,0.0
+333,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.25
+334,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.7000000000000001
+335,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+336,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1720.0,0.9
+337,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1680.0,0.2
+338,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.15000000000000002
+339,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.9500000000000001
+340,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.9500000000000001
+341,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9500000000000001
+342,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.75
+343,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.2
+344,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1400.0,0.75
+345,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1360.0,0.25
+346,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1320.0,0.30000000000000004
+347,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1280.0,0.9500000000000001
+348,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1240.0,0.9500000000000001
+349,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1200.0,0.9500000000000001
+350,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1160.0,0.9500000000000001
+351,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1120.0,0.9500000000000001
+352,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1080.0,0.25
+353,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1040.0,0.2
+354,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1200.0,0.25
+355,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.1,1160.0,0.0
+356,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1320.0,0.4
+357,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1480.0,0.0
+358,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1640.0,0.0
+359,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1800.0,0.0
+360,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.0
+361,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2120.0,0.0
+362,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2080.0,0.0
+363,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.0
+364,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.7000000000000001
+365,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.2
+366,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+367,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.15000000000000002
+368,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+369,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.6000000000000001
+370,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.4
+371,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.30000000000000004
+372,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9
+373,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9
+374,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.8500000000000001
+375,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.8500000000000001
+376,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+377,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.30000000000000004
+378,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+379,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.8
+380,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.0
+381,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.0
+382,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2080.0,0.0
+383,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+384,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.7000000000000001
+385,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.9500000000000001
+386,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.8
+387,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.7000000000000001
+388,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+389,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.75
+390,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+391,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9500000000000001
+392,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+393,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.35000000000000003
+394,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.25
+395,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+396,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.2
+397,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.65
+398,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.35000000000000003
+399,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.55
+400,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1560.0,0.9
+401,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.6000000000000001
+402,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.55
+403,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1640.0,0.5
+404,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.0
+405,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1760.0,0.0
+406,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.25
+407,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.0
+408,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.45
+409,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1800.0,0.55
+410,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.30000000000000004
+411,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.0
+412,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.7000000000000001
+413,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.6000000000000001
+414,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2000.0,0.7000000000000001
+415,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.0
+416,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.5
+417,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2080.0,0.0
+418,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+419,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.6000000000000001
+420,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.6000000000000001
+421,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2120.0,0.5
+422,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2080.0,0.0
+423,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+424,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.25
+425,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.2
+426,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.25
+427,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2080.0,0.0
+428,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+429,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.65
+430,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.0
+431,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+432,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.7000000000000001
+433,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2040.0,0.0
+434,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.0
+435,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.25
+436,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.25
+437,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.65
+438,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.5
+439,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.65
+440,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.55
+441,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.9500000000000001
+442,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.1,1880.0,0.0
+443,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.9500000000000001
+444,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9
+445,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.9
+446,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1920.0,0.55
+447,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.0
+448,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1840.0,0.4
+449,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.2
+450,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.6000000000000001
+451,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.6000000000000001
+452,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.55
+453,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.6000000000000001
+454,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1800.0,0.55
+455,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.0
+456,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1720.0,0.8
+457,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.2
+458,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.0
+459,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.9500000000000001
+460,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+461,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2120.0,0.55
+462,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2080.0,0.0
+463,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+464,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.35000000000000003
+465,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.5
+466,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.65
+467,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.6000000000000001
+468,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.9500000000000001
+469,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+470,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.15,1760.0,0.2
+471,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.25
+472,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.6000000000000001
+473,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.45
+474,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.9
+475,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1760.0,0.8
+476,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.15,1720.0,0.0
+477,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.7000000000000001
+478,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.0
+479,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+480,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+481,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.75
+482,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.30000000000000004
+483,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+484,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.2
+485,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.2
+486,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.7000000000000001
+487,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.75
+488,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+489,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.15000000000000002
+490,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.30000000000000004
+491,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.1
+492,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1880.0,0.75
+493,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.25
+494,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2000.0,0.8
+495,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.0
+496,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+497,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.8
+498,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.55
+499,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.8
+500,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+501,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.8
+502,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.25
+503,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.75
+504,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.7000000000000001
+505,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.25
+506,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2120.0,0.0
+507,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2080.0,0.0
+508,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.7000000000000001
+509,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+510,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.65
+511,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.15000000000000002
+512,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.75
+513,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.8
+514,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.9500000000000001
+515,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.8500000000000001
+516,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9
+517,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.9500000000000001
+518,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1640.0,0.8
+519,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9500000000000001
+520,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1760.0,0.25
+521,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1720.0,0.0
+522,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.15000000000000002
+523,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.0
+524,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+525,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+526,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.30000000000000004
+527,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.25
+528,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.0
+529,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+530,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.55
+531,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.65
+532,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.9500000000000001
+533,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+534,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,2000.0,0.9500000000000001
+535,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.25
+536,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.9
+537,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.2
+538,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.8
+539,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+540,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.25
+541,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.75
+542,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2080.0,0.25
+543,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2040.0,0.0
+544,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.65
+545,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.0,1960.0,0.7000000000000001
+546,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.30000000000000004
+547,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.75
+548,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.2
+549,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9
+550,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.7000000000000001
+551,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.8
+552,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.65
+553,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.7000000000000001
+554,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.15000000000000002
+555,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.9
+556,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1720.0,0.15000000000000002
+557,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+558,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.25
+559,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.8
+560,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.65
+561,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1720.0,0.35000000000000003
+562,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+563,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.75
+564,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.2
+565,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+566,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.75
+567,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1680.0,0.7000000000000001
+568,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.9500000000000001
+569,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1600.0,0.8500000000000001
+570,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1560.0,0.25
+571,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.7000000000000001
+572,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1480.0,0.7000000000000001
+573,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1440.0,0.7000000000000001
+574,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1400.0,0.8
+575,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1560.0,0.75
+576,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1520.0,0.0
+577,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1480.0,0.9
+578,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1640.0,0.15000000000000002
+579,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.0
+580,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1560.0,0.9
+581,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9
+582,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1480.0,0.2
+583,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.9500000000000001
+584,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1400.0,0.2
+585,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1360.0,0.2
+586,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1520.0,0.15000000000000002
+587,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.0
+588,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1840.0,0.0
+589,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1800.0,0.0
+590,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1760.0,0.2
+591,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.1
+592,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.0
+593,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.2
+594,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.65
+595,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1760.0,0.6000000000000001
+596,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.5
+597,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1680.0,0.8
+598,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1640.0,0.55
+599,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.8500000000000001
+600,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.5
+601,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1520.0,0.30000000000000004
+602,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.7000000000000001
+603,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1440.0,0.5
+604,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1600.0,0.55
+605,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1560.0,0.0
+606,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.30000000000000004
+607,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.2
+608,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.6000000000000001
+609,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1400.0,0.7000000000000001
+610,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1360.0,0.7000000000000001
+611,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1320.0,0.9500000000000001
+612,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1280.0,0.25
+613,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1240.0,0.35000000000000003
+614,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1400.0,0.25
+615,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1360.0,0.0
+616,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1320.0,0.7000000000000001
+617,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1480.0,0.9500000000000001
+618,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1440.0,0.0
+619,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1400.0,0.9500000000000001
+620,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1360.0,0.2
+621,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1320.0,0.9500000000000001
+622,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1480.0,0.9
+623,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1640.0,0.0
+624,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.0
+625,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.7000000000000001
+626,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.05
+627,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.7000000000000001
+628,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.0
+629,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.6000000000000001
+630,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.65
+631,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.2
+632,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.65
+633,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1640.0,0.2
+634,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1600.0,0.9500000000000001
+635,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.9
+636,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9
+637,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.30000000000000004
+638,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.5
+639,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1400.0,0.2
+640,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1560.0,0.6000000000000001
+641,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1720.0,0.0
+642,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+643,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.9
+644,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.25
+645,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1960.0,0.0
+646,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+647,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.5
+648,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1840.0,0.35000000000000003
+649,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1800.0,0.30000000000000004
+650,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.4
+651,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.9
+652,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.9500000000000001
+653,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.30000000000000004
+654,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9500000000000001
+655,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.55
+656,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.0
+657,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.45
+658,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.75
+659,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.8
+660,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.5
+661,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1520.0,0.15000000000000002
+662,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.65
+663,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.9500000000000001
+664,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1400.0,0.30000000000000004
+665,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,1560.0,0.1
+666,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1520.0,0.0
+667,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.55
+668,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.9500000000000001
+669,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1400.0,0.25
+670,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1360.0,0.9
+671,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1320.0,0.6000000000000001
+672,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1280.0,0.5
+673,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1240.0,0.30000000000000004
+674,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1200.0,0.65
+675,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1160.0,0.45
+676,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1120.0,0.9
+677,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1280.0,0.5
+678,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1240.0,0.0
+679,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1200.0,0.9500000000000001
+680,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1160.0,0.2
+681,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1120.0,0.9500000000000001
+682,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1080.0,0.75
+683,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1040.0,0.9500000000000001
+684,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,1200.0,0.30000000000000004
+685,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1160.0,0.0
+686,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,1120.0,0.8
+687,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1080.0,0.2
+688,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1040.0,0.8
+689,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1000.0,0.8500000000000001
+690,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,960.0,0.35000000000000003
+691,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,920.0,0.2
+692,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,880.0,0.7000000000000001
+693,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,840.0,0.9500000000000001
+694,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,800.0,0.9500000000000001
+695,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,760.0,0.8500000000000001
+696,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.45
+697,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,680.0,0.9500000000000001
+698,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.9500000000000001
+699,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,600.0,0.9500000000000001
+700,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,560.0,0.2
+701,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,520.0,0.75
+702,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,680.0,0.15000000000000002
+703,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,840.0,0.0
+704,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,800.0,0.0
+705,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,760.0,0.75
+706,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,720.0,0.25
+707,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,680.0,0.25
+708,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,640.0,0.15000000000000002
+709,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,800.0,0.30000000000000004
+710,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,760.0,0.0
+711,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,720.0,0.9
+712,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,680.0,0.9500000000000001
+713,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.9500000000000001
+714,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,600.0,0.15000000000000002
+715,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,560.0,0.25
+716,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,520.0,0.9500000000000001
+717,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,480.0,0.30000000000000004
+718,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,440.0,0.35000000000000003
+719,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,600.0,0.30000000000000004
+720,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.0
+721,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,520.0,0.75
+722,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,680.0,0.35000000000000003
+723,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,640.0,0.0
+724,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.65
+725,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.4
+726,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,520.0,0.2
+727,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,680.0,0.30000000000000004
+728,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,840.0,0.0
+729,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,800.0,0.0
+730,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,760.0,0.8500000000000001
+731,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,720.0,0.35000000000000003
+732,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,680.0,0.8500000000000001
+733,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.30000000000000004
+734,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.9500000000000001
+735,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.2
+736,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,520.0,0.9
+737,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,480.0,0.75
+738,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,440.0,0.35000000000000003
+739,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,400.0,0.25
+740,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,560.0,0.2
+741,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,520.0,0.0
+742,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,680.0,0.9500000000000001
+743,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.0
+744,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,800.0,0.9500000000000001
+745,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,760.0,0.0
+746,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,720.0,0.35000000000000003
+747,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,680.0,0.7000000000000001
+748,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,840.0,0.30000000000000004
+749,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,800.0,0.0
+750,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,760.0,0.9500000000000001
+751,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.25
+752,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,680.0,0.9
+753,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,640.0,0.25
+754,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.9500000000000001
+755,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.35000000000000003
+756,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,520.0,0.8500000000000001
+757,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,480.0,0.15000000000000002
+758,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,640.0,0.15000000000000002
+759,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.0
+760,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.25
+761,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,520.0,0.30000000000000004
+762,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,480.0,0.25
+763,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,440.0,0.9
+764,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,600.0,0.35000000000000003
+765,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,560.0,0.0
+766,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,520.0,0.9
+767,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,480.0,0.8500000000000001
+768,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,640.0,0.8500000000000001
+769,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.0
+770,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,560.0,0.9
+771,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,520.0,0.8
+772,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,480.0,0.9500000000000001
+773,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,440.0,0.30000000000000004
+774,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,400.0,0.15000000000000002
+775,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,560.0,0.8500000000000001
+776,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.1,720.0,0.0
+777,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,680.0,0.0
+778,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,640.0,0.9
+779,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,600.0,0.25
+780,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,760.0,0.8
+781,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,720.0,0.0
+782,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,880.0,0.9
+783,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,840.0,0.0
+784,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,800.0,0.8500000000000001
+785,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,760.0,0.8
+786,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,1,0.05,720.0,0.30000000000000004
+787,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,880.0,0.2
+788,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,840.0,0.0
+789,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,1000.0,0.1
+790,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1160.0,0.0
+791,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1120.0,0.0
+792,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1280.0,0.30000000000000004
+793,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1240.0,0.0
+794,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1400.0,0.8500000000000001
+795,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1560.0,0.0
+796,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1720.0,0.0
+797,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+798,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.4
+799,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.6000000000000001
+800,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+801,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.9500000000000001
+802,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.0
+803,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2040.0,0.0
+804,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.7000000000000001
+805,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.35000000000000003
+806,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9
+807,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.4
+808,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.4
+809,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.30000000000000004
+810,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.5
+811,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9500000000000001
+812,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.4
+813,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1840.0,0.35000000000000003
+814,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.0
+815,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.55
+816,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.5
+817,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.55
+818,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.55
+819,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9
+820,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.9500000000000001
+821,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1720.0,0.45
+822,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.0
+823,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.7000000000000001
+824,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.55
+825,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.55
+826,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9500000000000001
+827,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.9
+828,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.0
+829,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.65
+830,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+831,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.7000000000000001
+832,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.4
+833,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2040.0,0.0
+834,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+835,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+836,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.45
+837,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+838,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.75
+839,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.35000000000000003
+840,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1960.0,0.35000000000000003
+841,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+842,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.45
+843,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.45
+844,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+845,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.8500000000000001
+846,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9500000000000001
+847,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.8500000000000001
+848,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.55
+849,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.45
+850,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.45
+851,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9500000000000001
+852,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.35000000000000003
+853,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.0
+854,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1800.0,0.9500000000000001
+855,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.0
+856,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.35000000000000003
+857,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.30000000000000004
+858,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.35000000000000003
+859,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9500000000000001
+860,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.35000000000000003
+861,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.45
+862,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1480.0,0.8500000000000001
+863,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1440.0,0.35000000000000003
+864,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1600.0,0.25
+865,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1760.0,0.0
+866,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.0
+867,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.4
+868,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1840.0,0.4
+869,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.0
+870,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.5
+871,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.8
+872,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2080.0,0.0
+873,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2040.0,0.0
+874,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,2000.0,0.0
+875,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.4
+876,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,1920.0,0.9500000000000001
+877,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+878,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.30000000000000004
+879,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.75
+880,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.75
+881,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.45
+882,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.8
+883,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.30000000000000004
+884,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.8500000000000001
+885,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.75
+886,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1720.0,0.4
+887,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.0
+888,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.0
+889,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.30000000000000004
+890,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+891,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.2,1920.0,0.9500000000000001
+892,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.2,1880.0,0.9500000000000001
+893,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9500000000000001
+894,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.15000000000000002
+895,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+896,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9500000000000001
+897,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.9500000000000001
+898,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.0
+899,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+900,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.2
+901,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.25
+902,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1880.0,0.9500000000000001
+903,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.05,1840.0,0.0
+904,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+905,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+906,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1720.0,0.35000000000000003
+907,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,1880.0,0.9500000000000001
+908,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,1840.0,0.0
+909,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.30000000000000004
+910,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.0,1960.0,0.0
+911,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9500000000000001
+912,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.30000000000000004
+913,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,2040.0,0.45
+914,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,2000.0,0.0
+915,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.0,1960.0,0.0
+916,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.9500000000000001
+917,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+918,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,1840.0,0.9500000000000001
+919,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,2000.0,0.35000000000000003
+920,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,1,0.0,1960.0,0.0
+921,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1920.0,0.0
+922,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1880.0,0.9500000000000001
+923,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9500000000000001
+924,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+925,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.9500000000000001
+926,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1920.0,0.9
+927,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],0,0,0.05,1880.0,0.0
+928,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1840.0,0.9500000000000001
+929,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.9500000000000001
+930,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1760.0,0.30000000000000004
+931,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1720.0,0.9
+932,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1680.0,0.9500000000000001
+933,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1640.0,0.25
+934,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1600.0,0.9500000000000001
+935,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1560.0,0.9500000000000001
+936,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1520.0,0.9
+937,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1680.0,0.35000000000000003
+938,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],1,1,0.05,1840.0,0.0
+939,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.05,1800.0,0.0
+940,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],1,1,0.05,1960.0,0.9500000000000001
+941,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model3' 'TAR' 'STAR'],0,1,0.05,1920.0,0.0
+942,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],0,0,0.1,1880.0,0.25
+943,['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF'],['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR'],1,1,0.05,2040.0,0.9500000000000001
+944,"['model00' 'model1' 'model2' 'model3' 'TAR' 'STAR' 'RF' 'NN' 'LSTM'
+ 'Transformer']",['model00' 'model1' 'model3' 'TAR' 'STAR'],0,0,0.0,2000.0,0.05
