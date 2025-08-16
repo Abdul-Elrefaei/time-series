@@ -246,48 +246,78 @@ function TimeSeriesDashboard() {
       addLiveOutput('Loading candidate models (RF, AR1-4)...', 'code')
       addLiveOutput('Setting up R environment with rpy2...', 'code')
       
-      // Step 2: Try backend first, fall back to browser-based research algorithm
+      // Step 2: Try Shibo's original algorithm first, then backend, then fallback
       let mpsResult: any
       let usedBackend = false
       
       try {
-        addLiveOutput('Attempting to use Python/R backend...', 'code')
-        const mpsResponse = await fetch('/api/mps', {
+        addLiveOutput('Attempting to use Shibo\'s original MPS algorithm...', 'code')
+        const shiboResponse = await fetch('/api/shibo-mps', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             csv_path: uploadResult.abs_path,
-            timestamp_col: 'index',
             value_col: 'value',
-            differencing: false,
-            models: selectedModels,
-            mps_params: {
-              alpha_bar: targetMiscoverage,
-              gamma: 0.1,
-              lambda_max: 2000,
-              beta_search: 10,
-              alpha_search: 10,
-              bootstrap: 20,
-              start_n0: Math.max(50, Math.floor(uploadedData.length * 0.1)),
-              window_size: windowSize
-            },
+            alpha_bar: targetMiscoverage,
+            gamma: 0.1,
+            lambda_max: 2000,
+            beta_search: 10,
+            alpha_search: 10,
+            bootstrap: 20,
             lag: 10,
             label: `analysis_${uploadResult.dataset_id}`
           })
         })
         
-        mpsResult = await mpsResponse.json()
+        mpsResult = await shiboResponse.json()
         if (mpsResult.success) {
           usedBackend = true
-          addLiveOutput('✅ Using Python/R backend implementation', 'success')
+          addLiveOutput('✅ Using Shibo\'s original MPS implementation', 'success')
         } else {
-          throw new Error(mpsResult.error || 'Backend failed')
+          throw new Error(mpsResult.error || 'Shibo\'s algorithm failed')
         }
-      } catch (backendError) {
-        addLiveOutput(`Backend unavailable: ${backendError}`, 'error')
-        addLiveOutput('🔄 Falling back to browser-based research algorithm...', 'info')
+      } catch (shiboError) {
+        addLiveOutput(`Shibo's algorithm unavailable: ${shiboError}`, 'error')
+        addLiveOutput('🔄 Falling back to conda environment backend...', 'info')
         
-        // Use browser-based research MPS algorithm
+        try {
+          addLiveOutput('Attempting to use Python/R backend...', 'code')
+          const mpsResponse = await fetch('/api/mps', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              csv_path: uploadResult.abs_path,
+              timestamp_col: 'index',
+              value_col: 'value',
+              differencing: false,
+              models: selectedModels,
+              mps_params: {
+                alpha_bar: targetMiscoverage,
+                gamma: 0.1,
+                lambda_max: 2000,
+                beta_search: 10,
+                alpha_search: 10,
+                bootstrap: 20,
+                start_n0: Math.max(50, Math.floor(uploadedData.length * 0.1)),
+                window_size: windowSize
+              },
+              lag: 10,
+              label: `analysis_${uploadResult.dataset_id}`
+            })
+          })
+          
+          mpsResult = await mpsResponse.json()
+          if (mpsResult.success) {
+            usedBackend = true
+            addLiveOutput('✅ Using Python/R backend implementation', 'success')
+          } else {
+            throw new Error(mpsResult.error || 'Backend failed')
+          }
+        } catch (backendError) {
+          addLiveOutput(`Backend unavailable: ${backendError}`, 'error')
+          addLiveOutput('🔄 Falling back to browser-based research algorithm...', 'info')
+          
+          // Use browser-based research MPS algorithm
         setAnalysisMessage('Running browser-based research MPS...')
         addLiveOutput('Initializing TypeScript research implementation...', 'code')
         
