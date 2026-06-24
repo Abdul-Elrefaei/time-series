@@ -2,331 +2,303 @@
 """
 MPS research bridge for the dashboard.
 
-Connects uploaded CSV data to the MPS implementation from
-Li and Zheng (2025), arXiv:2506.05544.
+Builds a loss matrix from an uploaded CSV (Random Forest + AR models), then
+runs the Li & Zheng (2025) MPS algorithm via MPS_functions_compat — a
+pure-Python implementation that requires no rpy2/R and runs on Python 3.9+.
 """
 
 import sys
 import os
 import json
-import pandas as pd
-import numpy as np
-from pathlib import Path
+import time
 import tempfile
-import shutil
 
-# Add MPS research code to path (override with MPS_REPO_DIR env var)
-_mps_repo = os.environ.get('MPS_REPO_DIR')
-shibo_mps_path = Path(_mps_repo) if _mps_repo else Path(__file__).parent.parent.parent.parent / "time-series" / "MPS"
-sys.path.insert(0, str(shibo_mps_path))
+import numpy as np
+import pandas as pd
+from pathlib import Path
 
-def import_mps_functions():
-    """
-    Selectively import MPS_functions.py while skipping TensorFlow-dependent code.
-    """
-    # Temporarily modify the MPS_functions module to skip TensorFlow
-    import importlib.util
-    import types
-    
-    # Read the original file
-    mps_file_path = shibo_mps_path / "MPS_functions.py"
-    with open(mps_file_path, 'r') as f:
-        content = f.read()
-    
-    # Comment out TensorFlow import and TensorFlow-dependent functions
-    modified_content = content.replace(
-        'import tensorflow as tf', 
-        '# import tensorflow as tf  # Commented out for bridge compatibility'
-    )
-    
-    # Comment out TensorFlow-dependent functions
-    lines = modified_content.split('\n')
-    in_tf_function = False
-    modified_lines = []
-    
-    for line in lines:
-        if line.startswith('def build_decoder_only_transformer'):
-            in_tf_function = True
-            modified_lines.append('# ' + line + '  # TensorFlow function - commented out')
-        elif in_tf_function and line.startswith('def ') and 'transformer' not in line.lower():
-            in_tf_function = False
-            modified_lines.append(line)
-        elif in_tf_function:
-            modified_lines.append('# ' + line if line.strip() else line)
-        else:
-            modified_lines.append(line)
-    
-    modified_content = '\n'.join(modified_lines)
-    
-    # Create a temporary module
-    spec = importlib.util.spec_from_loader("mps_functions_temp", loader=None)
-    module = importlib.util.module_from_spec(spec)
-    
-    # Execute the modified code in the module namespace
-    exec(modified_content, module.__dict__)
-    
-    return module
+# Ensure this directory is on the path so MPS_functions_compat is importable
+sys.path.insert(0, str(Path(__file__).parent))
 
-def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int = 10, start_idx: int = 50):
-    """
-    Create a loss matrix from CSV data using simple models like AR(1), AR(2), etc.
-    Following the research approach with simpler models for uploaded CSV data.
-    """
-    # Import the modified MPS functions
-    mps_module = import_mps_functions()
-    create_sequences = mps_module.create_sequences
-    
-    from sklearn.ensemble import RandomForestRegressor
-    
-    # Try to import statsmodels, fallback if not available
-    try:
-        import statsmodels.api as sm
-        from statsmodels.tsa.ar_model import AutoReg
-        HAS_STATSMODELS = True
-    except ImportError:
-        HAS_STATSMODELS = False
-        print("[shibo-mps] Statsmodels not available, using simplified models", file=sys.stderr)
-    
-    # Load the data
+from MPS_functions_compat import MPS  # noqa: E402
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Loss-matrix construction
+# ─────────────────────────────────────────────────────────────────────────────
+
+def _load_series(csv_path: str, value_col: str) -> np.ndarray:
     df = pd.read_csv(csv_path)
     if value_col in df.columns:
-        data = df[value_col].values
+        return df[value_col].astype(float).to_numpy()
+    # Fall back to first numeric column
+    for col in df.columns:
+        if pd.api.types.is_numeric_dtype(df[col]):
+            print(f"[shibo-mps] value_col '{value_col}' not found; using '{col}'",
+                  file=sys.stderr)
+            return df[col].astype(float).to_numpy()
+    raise ValueError(f"No numeric column found.  Columns: {list(df.columns)}")
+
+
+def _create_sequences(data: np.ndarray, lag: int):
+    """Create (X, y) pairs with lagged features."""
+    X, y = [], []
+    for i in range(len(data) - lag):
+        X.append(data[i:i + lag])
+        y.append(data[i + lag])
+    return np.array(X, dtype=float), np.array(y, dtype=float)
+
+
+def _build_loss_matrix(data: np.ndarray, lag: int = 10,
+                       start_idx: int = 50) -> pd.DataFrame:
+    """
+    Build a loss matrix (squared prediction errors) for RF, AR1, AR2.
+    Falls back to AR-only if sklearn is unavailable.
+    """
+    try:
+        from sklearn.ensemble import RandomForestRegressor
+        has_sklearn = True
+    except ImportError:
+        has_sklearn = False
+        print("[shibo-mps] sklearn not available; using AR models only",
+              file=sys.stderr)
+
+    try:
+        from statsmodels.tsa.ar_model import AutoReg
+        has_statsmodels = True
+    except ImportError:
+        has_statsmodels = False
+        print("[shibo-mps] statsmodels not available; using MA fallback",
+              file=sys.stderr)
+
+    X, y = _create_sequences(data, lag)
+    n = y.shape[0]
+
+    column_names = []
+    if has_sklearn:
+        column_names.append('RF')
+    if has_statsmodels:
+        column_names += ['AR1', 'AR2']
     else:
-        # Use first numeric column
-        numeric_cols = df.select_dtypes(include=[np.number]).columns
-        if len(numeric_cols) > 0:
-            data = df[numeric_cols[0]].values
-        else:
-            raise ValueError(f"No numeric column found in CSV. Available columns: {list(df.columns)}")
-    
-    # Create sequences for models
-    x_train, y_train = create_sequences(data.reshape((-1, 1)), lag)
-    
-    # Define simpler models for CSV data
-    if HAS_STATSMODELS:
-        column_names = ['RF', 'AR1', 'AR2']
-    else:
-        column_names = ['RF', 'MA']  # Moving average as fallback
-        
-    Loss_matrix = pd.DataFrame(columns=column_names)
-    
-    print(f"[shibo-mps] Creating loss matrix with {len(data)} data points", file=sys.stderr)
-    print(f"[shibo-mps] Using lag={lag}, starting from index {start_idx}", file=sys.stderr)
-    
-    for t in range(start_idx, y_train.shape[0]):
+        column_names.append('MA')
+
+    if not column_names:
+        raise RuntimeError("Neither sklearn nor statsmodels is installed.")
+
+    rows = []
+    print(f"[shibo-mps] Building loss matrix: {n} steps, models={column_names}",
+          file=sys.stderr)
+
+    for t in range(start_idx, n):
         if t % 50 == 0:
-            print(f"[shibo-mps] Processing time step {t}/{y_train.shape[0]}", file=sys.stderr)
-            
-        errors = []
-        
-        # Random Forest
-        try:
-            rf_model = RandomForestRegressor(n_estimators=50, random_state=42, max_depth=5)
-            rf_model.fit(x_train[:t, :], y_train[:t])
-            rf_pred = rf_model.predict(x_train[t:t + 1, :])[0]
-            errors.append((rf_pred - y_train[t]) ** 2)
-        except:
-            errors.append(np.nan)
-        
-        if HAS_STATSMODELS:
-            # AR(1) model
+            print(f"[shibo-mps] Step {t}/{n}", file=sys.stderr)
+
+        errs = {}
+
+        if has_sklearn:
             try:
-                ar1_data = data[:t+lag]
-                if len(ar1_data) > 5:
-                    ar1_model = AutoReg(ar1_data, lags=1, trend='c').fit()
-                    ar1_pred = ar1_model.forecast(steps=1)[0]
-                    errors.append((ar1_pred - y_train[t]) ** 2)
-                else:
-                    errors.append(np.nan)
-            except:
-                errors.append(np.nan)
-                
-            # AR(2) model  
-            try:
-                ar2_data = data[:t+lag]
-                if len(ar2_data) > 10:  # Need enough data for AR(2)
-                    ar2_model = AutoReg(ar2_data, lags=2, trend='c').fit()
-                    ar2_pred = ar2_model.forecast(steps=1)[0]
-                    errors.append((ar2_pred - y_train[t]) ** 2)
-                else:
-                    errors.append(np.nan)
-            except:
-                errors.append(np.nan)
+                rf = RandomForestRegressor(n_estimators=50, random_state=42,
+                                           max_depth=5, n_jobs=1)
+                rf.fit(X[:t], y[:t])
+                pred = rf.predict(X[t:t + 1])[0]
+                errs['RF'] = (pred - y[t]) ** 2
+            except Exception:
+                errs['RF'] = np.nan
+
+        if has_statsmodels:
+            for p in (1, 2):
+                key = f'AR{p}'
+                train = data[:t + lag]
+                try:
+                    if len(train) > p + 2:
+                        res  = AutoReg(train, lags=p, trend='c').fit()
+                        pred = res.forecast(steps=1)[0]
+                        errs[key] = (pred - y[t]) ** 2
+                    else:
+                        errs[key] = np.nan
+                except Exception:
+                    errs[key] = np.nan
         else:
-            # Simple moving average as fallback
-            try:
-                ma_window = min(5, t)
-                if ma_window > 0:
-                    ma_pred = np.mean(data[t-ma_window:t])
-                    errors.append((ma_pred - y_train[t]) ** 2)
-                else:
-                    errors.append(np.nan)
-            except:
-                errors.append(np.nan)
-        
-        # Add row to loss matrix
-        new_row = pd.DataFrame([{k: v for (k, v) in zip(column_names, errors)}])
-        Loss_matrix = pd.concat([Loss_matrix, new_row], ignore_index=True)
-    
-    # Remove rows with NaN values
-    Loss_matrix = Loss_matrix.dropna()
-    
-    print(f"[shibo-mps] Loss matrix created: {Loss_matrix.shape[0]} rows, {Loss_matrix.shape[1]} models", file=sys.stderr)
-    return Loss_matrix
+            window  = min(5, t)
+            ma_pred = np.mean(data[t - window:t]) if window > 0 else data[t - 1]
+            errs['MA'] = (ma_pred - y[t]) ** 2
+
+        rows.append({k: errs.get(k, np.nan) for k in column_names})
+
+    df = pd.DataFrame(rows, columns=column_names)
+    # Replace per-column NaNs with that column's mean to keep shape consistent
+    for col in df.columns:
+        if df[col].isna().all():
+            df[col] = 1e9
+        else:
+            df[col] = df[col].fillna(df[col].mean())
+    df = df.dropna()
+
+    print(f"[shibo-mps] Loss matrix: {df.shape[0]} rows × {df.shape[1]} models",
+          file=sys.stderr)
+    return df
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Main analysis entry point
+# ─────────────────────────────────────────────────────────────────────────────
 
 def run_shibo_mps_on_csv(config: dict) -> dict:
-    """
-    Run the Li & Zheng MPS algorithm on uploaded CSV data
-    """
-    # Import the modified MPS functions
-    mps_module = import_mps_functions()
-    MPS = mps_module.MPS
-    
-    csv_path = config.get('csv_path')
-    value_col = config.get('value_col', 'value')
-    alpha_bar = config.get('alpha_bar', 0.2)
-    gamma = config.get('gamma', 0.1)
-    lambda_max = config.get('lambda_max', 2000)
-    beta_search = config.get('beta_search', 10)
-    alpha_search = config.get('alpha_search', 10)
-    bootstrap = config.get('bootstrap', 20)
-    lag = config.get('lag', 10)
-    label = config.get('label', 'dashboard_analysis')
-    
-    print(f"[shibo-mps] SHIBO-MPS-BRIDGE: Starting analysis on {csv_path}", file=sys.stderr)
-    print(f"[shibo-mps] Parameters: α̅={alpha_bar}, γ={gamma}, λ_max={lambda_max}", file=sys.stderr)
-    
+    csv_path     = config.get('csv_path', '')
+    value_col    = config.get('value_col', 'value')
+    alpha_bar    = float(config.get('alpha_bar', 0.2))
+    gamma        = float(config.get('gamma', 0.1))
+    lambda_max   = float(config.get('lambda_max', 2000.0))
+    beta_search  = int(config.get('beta_search', 10))
+    alpha_search = int(config.get('alpha_search', 10))
+    bootstrap    = int(config.get('bootstrap', 50))
+    lag          = int(config.get('lag', 10))
+    label        = config.get('label', 'dashboard_analysis')
+
+    print(f"[shibo-mps] csv={csv_path}  value_col={value_col}", file=sys.stderr)
+    print(f"[shibo-mps] ᾱ={alpha_bar}  γ={gamma}  λ_max={lambda_max}",
+          file=sys.stderr)
+
+    t_start = time.time()
+    orig_cwd = os.getcwd()
+    tmp_dir  = None
+
     try:
-        # Step 1: Create loss matrix from CSV data
-        print("[shibo-mps] Step 1: Creating loss matrix from CSV data", file=sys.stderr)
-        Loss_matrix = create_loss_matrix_for_csv(csv_path, value_col, lag)
-        
-        if Loss_matrix.shape[0] < 50:
-            raise ValueError(f"Not enough data points for analysis. Got {Loss_matrix.shape[0]}, need at least 50.")
-        
-        # Step 2: Save loss matrix temporarily
-        temp_dir = tempfile.mkdtemp()
-        loss_matrix_path = os.path.join(temp_dir, 'temp_loss_matrix.csv')
-        Loss_matrix.to_csv(loss_matrix_path, index=False)
-        
-        # Step 3: Run MPS algorithm
-        print("[shibo-mps] Step 2: Running MPS algorithm", file=sys.stderr)
-        
-        # Change to temp directory to avoid cluttering
-        original_cwd = os.getcwd()
-        os.chdir(temp_dir)
-        
-        # Use a higher start index from the research code (150) but adapt to data size
-        start_idx = max(100, min(150, Loss_matrix.shape[0] // 3))
-        # Adjust bootstrap parameter based on available data
-        adjusted_bootstrap = min(bootstrap, max(5, start_idx // 10))
-        print(f"[shibo-mps] Using start index: {start_idx}, adjusted bootstrap: {adjusted_bootstrap}", file=sys.stderr)
-        
-        # Call MPS function from MPS_functions.py
-        MPS_result = MPS(
-            Loss=Loss_matrix, 
-            start=start_idx, 
-            alpha_bar=alpha_bar,
-            gamma=gamma,
-            lambda_max=lambda_max,
-            beta_search=beta_search,
-            alpha_search=alpha_search,
-            bootstrap=adjusted_bootstrap,
-            lable=label
+        data = _load_series(csv_path, value_col)
+        if len(data) < 60:
+            raise ValueError(f"Series too short ({len(data)} points; need ≥ 60).")
+
+        loss_df  = _build_loss_matrix(data, lag=lag, start_idx=max(20, lag + 1))
+        if len(loss_df) < 30:
+            raise ValueError(
+                f"Loss matrix has only {len(loss_df)} rows after NaN removal; "
+                "need at least 30."
+            )
+
+        start_n0 = max(20, min(100, len(loss_df) // 3))
+
+        # MPS() writes a CSV log to cwd; use a temp dir to avoid cluttering
+        tmp_dir = tempfile.mkdtemp()
+        os.chdir(tmp_dir)
+
+        print(f"[shibo-mps] Running MPS: start={start_n0}  bootstrap={bootstrap}",
+              file=sys.stderr)
+
+        # MPS() returns the DataFrame directly; we use it instead of re-reading CSV
+        results = MPS(
+            Loss         = loss_df,
+            start        = start_n0,
+            alpha_bar    = alpha_bar,
+            gamma        = gamma,
+            lambda_max   = lambda_max,
+            beta_search  = beta_search,
+            alpha_search = alpha_search,
+            bootstrap    = bootstrap,
+            lable        = label,
         )
-        
-        # Step 4: Read the results file that MPS function creates
-        result_files = [f for f in os.listdir('.') if f.startswith('MPS_logs_') and f.endswith(f'{label}.csv')]
-        if not result_files:
-            raise FileNotFoundError("MPS algorithm did not create expected results file")
-        
-        result_file = result_files[0]
-        print(f"[shibo-mps] Reading results from {result_file}", file=sys.stderr)
-        
-        results_df = pd.read_csv(result_file)
-        print(f"[shibo-mps] Results loaded: {len(results_df)} time steps", file=sys.stderr)
-        
-        # Step 5: Convert to dashboard format
-        time_steps = results_df['t'].tolist()
-        mps_miscoverage = results_df['mis_cover_rate'].tolist()
-        mcs_miscoverage = results_df['uncal_cover_rate'].tolist()
-        
-        # Calculate set sizes (count models in MPS strings)
-        def count_models_in_set(mps_str):
-            if pd.isna(mps_str) or mps_str == '':
-                return 0
-            # MPS sets are stored as strings like "RF, AR1" or as R vectors
-            try:
-                if isinstance(mps_str, str):
-                    # Handle R vector format like 'c("RF", "AR1")'
-                    if mps_str.startswith('c('):
-                        # Extract items from R vector
-                        import re
-                        matches = re.findall(r'"([^"]*)"', mps_str)
-                        return len(matches)
-                    else:
-                        # Handle comma-separated format
-                        return len([m.strip() for m in mps_str.split(',') if m.strip()])
-                else:
-                    return 1  # Single model
-            except:
-                return 1  # Default fallback
-        
-        mps_set_sizes = [count_models_in_set(mps) for mps in results_df['MPS']]
-        mcs_set_sizes = [count_models_in_set(mps) for mps in results_df['uncal_MPS']]
-        
-        # Cleanup
-        os.chdir(original_cwd)
-        shutil.rmtree(temp_dir)
-        
+
+        os.chdir(orig_cwd)
+
+        elapsed = time.time() - t_start
+
+        all_models = list(loss_df.columns)
+
+        def set_size(col):
+            return [
+                len([m for m in str(v).split(',') if m.strip()])
+                for v in results.get(col, [])
+            ]
+
+        def model_in_set(col, model):
+            return [
+                1 if model in [m.strip() for m in str(v).split(',')]
+                else 0
+                for v in results.get(col, [])
+            ]
+
+        # Per-model inclusion arrays: {model: [0/1, 0/1, ...]}
+        mps_inclusion = {m: model_in_set('MPS', m) for m in all_models}
+
+        # Which model was best at each step
+        best_per_step = results['best_model'].tolist() if 'best_model' in results else []
+
+        # Summary statistics per model
+        model_stats = {}
+        for m in all_models:
+            best_count = best_per_step.count(m) if best_per_step else 0
+            in_set_count = sum(mps_inclusion.get(m, []))
+            model_stats[m] = {
+                'pct_best':   round(100 * best_count / max(len(best_per_step), 1), 1),
+                'pct_in_set': round(100 * in_set_count / max(len(results), 1), 1),
+            }
+
+        mps_sizes    = set_size('MPS')
+        avg_miscov   = float(results['mis_cover_rate'].mean()) if len(results) else 0.0
+        avg_set_size = float(np.mean(mps_sizes)) if mps_sizes else 0.0
+
+        # Latest recommendation: models in the last M_t
+        latest_set = [m.strip() for m in str(results['MPS'].iloc[-1]).split(',') if m.strip()] \
+            if len(results) else all_models
+
+        print(
+            f"[shibo-mps] Results: {len(results)} steps, "
+            f"avg miscoverage={avg_miscov:.3f}, "
+            f"avg set size={avg_set_size:.1f}",
+            file=sys.stderr,
+        )
+
         return {
             'success': True,
             'data': {
-                'time_steps': time_steps,
-                'mps_miscoverage_rate': mps_miscoverage,
-                'mcs_miscoverage_rate': mcs_miscoverage,
-                'mps_set_size': mps_set_sizes,
-                'mcs_set_size': mcs_set_sizes,
-                'alpha_t_values': results_df['alpha_t'].tolist(),
-                'lambda_t_values': results_df['lambda_t'].tolist(),
-                'models': Loss_matrix.columns.tolist(),
-                'implementation': 'MPS (Li & Zheng, Python/R)',
-                'total_timesteps': len(time_steps),
-                'target_miscoverage': alpha_bar
-            }
+                'time_steps':             results['t'].tolist(),
+                'mps_miscoverage_rate':   results['mis_cover_rate'].tolist(),
+                'mcs_miscoverage_rate':   results['uncal_cover_rate'].tolist(),
+                'mps_set_size':           mps_sizes,
+                'mcs_set_size':           set_size('uncal_MPS'),
+                'alpha_t_values':         results['alpha_t'].tolist(),
+                'lambda_t_values':        results['lambda_t'].tolist(),
+                'models':                 all_models,
+                'mps_inclusion':          mps_inclusion,
+                'best_model_per_step':    best_per_step,
+                'model_stats':            model_stats,
+                'latest_recommendation':  latest_set,
+                'implementation':         'MPS (Li & Zheng 2025) — Python bootstrap MCS',
+                'total_timesteps':        len(results),
+                'target_miscoverage':     alpha_bar,
+                'server_execution_time':  elapsed,
+            },
         }
-        
-    except Exception as e:
-        print(f"[shibo-mps] ERROR: {str(e)}", file=sys.stderr)
+
+    except Exception as exc:
+        print(f"[shibo-mps] ERROR: {exc}", file=sys.stderr)
+        try:
+            os.chdir(orig_cwd)
+        except Exception:
+            pass
         return {
             'success': False,
-            'error': str(e),
-            'details': f"Failed to run MPS algorithm: {str(e)}"
+            'error':   str(exc),
+            'details': f"Bridge script error: {exc}",
         }
+    finally:
+        if tmp_dir:
+            import shutil
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+
 
 def main():
     try:
-        # Read configuration from command line or stdin
         if len(sys.argv) > 1:
             config = json.loads(sys.argv[1])
         else:
-            config_data = sys.stdin.read().strip()
-            config = json.loads(config_data) if config_data else {}
-        
-        # Run MPS algorithm
+            raw    = sys.stdin.read().strip()
+            config = json.loads(raw) if raw else {}
         result = run_shibo_mps_on_csv(config)
-        
-        # Output result as JSON
         print(json.dumps(result))
-        
-    except Exception as e:
-        error_result = {
-            'success': False,
-            'error': str(e),
-            'details': f"Bridge script error: {str(e)}"
-        }
-        print(json.dumps(error_result))
+    except Exception as exc:
+        print(json.dumps({'success': False, 'error': str(exc)}))
         sys.exit(1)
 
-if __name__ == "__main__":
-    main() 
+
+if __name__ == '__main__':
+    main()

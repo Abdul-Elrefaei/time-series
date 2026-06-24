@@ -300,76 +300,59 @@ export function runResearchMPS(
   
   // Main MPS loop (from time start to K-1)
   for (let t = start; t < K - 1; t++) {
-    console.log(`MPS Research Algorithm: Processing time step ${t}`)
-    
     // 1. Compute model losses at time t
     const trainData = timeSeries.slice(0, t + 1)
     const actualNext = timeSeries[t + 1]
-    
+
     const losses: { [model: string]: number } = {}
-    
-    // Fit AR models
+
     for (let p = 1; p <= 5; p++) {
       const { prediction } = fitAR(trainData, p)
-      losses[`AR${p}`] = Math.pow(prediction - actualNext, 2)
+      losses[`AR${p}`] = (prediction - actualNext) ** 2
     }
-    
-    // Fit MA models  
     for (let q = 1; q <= 5; q++) {
       const { prediction } = fitMA(trainData, q)
-      losses[`MA${q}`] = Math.pow(prediction - actualNext, 2)
+      losses[`MA${q}`] = (prediction - actualNext) ** 2
     }
-    
-    // 2. Update F_t (miscoverage indicator history)
-    // Find beta_t for current time step
+
+    // 2. Find beta_t: smallest alpha at which MCS still contains the best model
+    const bestModel = Object.keys(losses).reduce((a, b) => losses[a] < losses[b] ? a : b)
     let beta_t = 0
-    for (let beta_try = 0; beta_try < 1; beta_try += 1/beta_search) {
-      const mcs_beta = simplifiedMCS(losses, beta_try, bootstrap)
-      const bestModel = Object.keys(losses).reduce((a, b) => losses[a] < losses[b] ? a : b)
-      
+    for (let k = 0; k < beta_search; k++) {
+      const alpha_try = (k + 1) / beta_search
+      const mcs_beta = simplifiedMCS(losses, alpha_try, bootstrap)
       if (!mcs_beta.includes(bestModel)) {
-        beta_t = beta_try - 1/beta_search
+        beta_t = k / beta_search
         break
       }
     }
-    
-    // Update F_t (shift and append new beta_t)
+
+    // Update F_t history (circular buffer)
     F_t.shift()
     F_t.push(beta_t)
-    
-    // 3. Update alpha_t (core MPS optimization)
+
+    // 3. Find optimal alpha_t by minimising penalised MCS size
     const alpha_t_losses: number[] = []
-    
-    for (let alpha_index = 0; alpha_index < alpha_search; alpha_index++) {
-      const alpha_try = (alpha_index + 1) / alpha_search
+    for (let k = 0; k < alpha_search; k++) {
+      const alpha_try = (k + 1) / alpha_search
       const mcs_alpha = simplifiedMCS(losses, alpha_try, bootstrap)
-      
-      // Core MPS formula: |MCS| + lambda_t * (1-alpha_bar) * mean(F_t < alpha_try)
-      const mcs_size = mcs_alpha.length
       const f_t_indicator = F_t.filter(f => f < alpha_try).length / F_t.length
-      const loss = mcs_size + lambda_t * (1 - alpha_bar) * f_t_indicator
-      
-      alpha_t_losses.push(loss)
+      alpha_t_losses.push(mcs_alpha.length + lambda_t * (1 - alpha_bar) * f_t_indicator)
     }
-    
-    // Find optimal alpha_t
     const minIndex = alpha_t_losses.indexOf(Math.min(...alpha_t_losses))
-    alpha_t = ((minIndex + 1) / alpha_search) * (lambda_t < lambda_max ? 1 : 0)
-    
+    alpha_t = Math.max(0.01, Math.min(0.99, (minIndex + 1) / alpha_search))
+
     // 4. Get MPS and uncalibrated MPS
     const MPS = simplifiedMCS(losses, alpha_t, bootstrap)
     const uncal_MPS = simplifiedMCS(losses, alpha_bar, bootstrap)
-    
-    // 5. Check miscoverage
-    const bestModel = Object.keys(losses).reduce((a, b) => losses[a] < losses[b] ? a : b)
+
+    // 5. Miscoverage indicators (0 = covered, 1 = miscovered)
     const mis_cover_rate = MPS.includes(bestModel) ? 0 : 1
     const uncal_cover_rate = uncal_MPS.includes(bestModel) ? 0 : 1
-    
-    // 6. Update lambda_t (core MPS update rule)
-    lambda_t = lambda_t - gamma * lambda_max * (alpha_bar - mis_cover_rate)
-    lambda_t = Math.max(0, lambda_t) // Ensure non-negative
-    
-    // Store result
+
+    // 6. Update lambda_t
+    lambda_t = Math.max(0, lambda_t - gamma * lambda_max * (alpha_bar - mis_cover_rate))
+
     results.push({
       t: t - start,
       MPS,
@@ -378,7 +361,7 @@ export function runResearchMPS(
       uncal_cover_rate,
       alpha_t,
       lambda_t,
-      beta_t
+      beta_t,
     })
   }
   

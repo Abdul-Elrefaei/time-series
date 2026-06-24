@@ -1,32 +1,71 @@
-# Time Series Dashboard
+# Time Series MPS Dashboard
 
-A web application for analyzing nonstationary time series using Model Prediction Sets (MPS). The dashboard provides a browser-based workflow for the algorithm developed by Shibo Li and Yao Zheng (University of Connecticut): upload a CSV, configure parameters, and inspect model selection results over time.
+A web dashboard that runs the Model Prediction Set (MPS) algorithm from the paper "Online Conformal Model Selection for Nonstationary Time Series" by Shibo Li and Yao Zheng (arXiv:2506.05544, 2025).
 
-## Background
+Upload a CSV, run the analysis, and get back a concrete answer: which forecasting model to use right now, and how confident the algorithm is about that choice.
 
-Standard model selection methods (AIC, BIC, cross-validation) assume relatively stable data-generating processes. When a time series shifts regimes, fixed selection criteria often fail to maintain reliable coverage. MPS addresses this by updating its selection threshold online based on recent miscoverage, targeting a user-specified rate (typically 0.2).
+## Attribution
 
-This repository contains:
-
-- **`time-series-dashboard/`** — Next.js web application (frontend, API routes, Python bridges)
-- **`time-series/MPS/`** — Research implementation: MPS algorithm, simulation scripts, and benchmark datasets (VIX, ETT)
-
-## Authors and attribution
-
-| Role | Name |
-|------|------|
-| MPS algorithm and research code | Shibo Li, Yao Zheng |
+| Contribution | Author(s) |
+|---|---|
+| MPS algorithm and research code | Shibo Li, Yao Zheng (University of Connecticut) |
 | Web dashboard | Abdulrahman Elrefaei |
 
-Paper: Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." [arXiv:2506.05544](https://arxiv.org/abs/2506.05544).
+Paper: Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544 (2025).
 
-## Features
+## What this does
 
-- CSV upload with automatic column detection
-- MPS analysis with configurable parameters (alpha_bar, gamma, lambda_max, bootstrap size)
-- Candidate models including AR, MA, random forest, TAR, and STAR
-- Interactive Plotly charts for miscoverage rates, model set sizes, and time series views
-- Three execution paths: Python/R backend, research bridge, and in-browser TypeScript fallback
+Standard model selection (AIC, BIC, cross-validation) picks one model and sticks with it. That breaks down when time series data shifts regimes — financial volatility spikes, energy demand patterns change, economic structure shifts.
+
+MPS maintains a *set* of candidate models at each time step. The set expands when conditions are uncertain and contracts when one model clearly dominates. The algorithm guarantees that the true best model is in the set at a user-specified long-run rate (default: 80% of the time, i.e., miscoverage target 0.2).
+
+The dashboard runs the full algorithm and shows:
+- Which specific models are recommended right now
+- How often each model was best across the analysis window
+- How the recommendation changed over time (the regime-switching pattern)
+- Whether the miscoverage guarantee is being met
+
+## Architecture
+
+```
+Browser
+  |
+  |-- Upload CSV ---------> /api/upload
+  |                              |
+  |                         public/uploads/<hash>.csv
+  |
+  |-- Run Analysis -------> /api/shibo-mps
+                                 |
+                            shibo_mps_bridge.py
+                                 |
+                          _build_loss_matrix()
+                          |   |   |
+                          RF  AR1  AR2
+                          (one-step-ahead squared errors, rolling window)
+                                 |
+                          MPS_functions_compat.py
+                          - _mcs_pvalues()     bootstrap T_max statistic
+                          - mcs_at_alpha()     model confidence set at level alpha
+                          - MPS()              Algorithm 1, Li & Zheng 2025
+                            - beta_t           how well historical MCS predicted current winner
+                            - alpha_t          penalized set size objective
+                            - lambda_t         adaptive penalty weight (control loop)
+                                 |
+                           JSON response
+                           - time_steps
+                           - mps_miscoverage_rate   (binary, per step)
+                           - mps_set_size
+                           - mps_inclusion          (per-model binary matrix)
+                           - best_model_per_step
+                           - latest_recommendation
+                           - model_stats
+                                 |
+                        PlotlyCharts.tsx
+                        - ModelSelectionHeatmap   which models in M_t over time
+                        - ModelSummaryChart       % best vs % in set per model
+                        - ResearchPlots           miscoverage rate + set size
+                        - Recommendation card     current answer
+```
 
 ## Quick start
 
@@ -36,56 +75,61 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open http://localhost:3000. Upload a CSV, click Run MPS Analysis.
 
-For full Python/R analysis, install backend dependencies:
+Python backend (required for the MPS algorithm):
 
 ```bash
-cd time-series-dashboard/dashboard/python_backend
-pip install -r requirements.txt
+pip install numpy pandas scikit-learn statsmodels
 ```
 
-Set environment variables if needed (see `.env.example` in the dashboard directory).
+Python 3.9+ is sufficient. No R required.
 
-## Project structure
+## Repository layout
 
 ```
 time-series/
 ├── README.md
 ├── time-series/
-│   └── MPS/                    # Research implementation (Li & Zheng)
+│   └── MPS/                      Original research code (Li & Zheng)
 │       ├── MPS_functions.py
 │       ├── MPS_sim_*.py
 │       └── real_data/
 └── time-series-dashboard/
     └── dashboard/
-        ├── src/                # Next.js frontend and API routes
-        ├── python_backend/     # Python bridges for MPS execution
-        ├── r_backend/          # Synthetic DGP demo bridge
-        └── public/sample_datasets/
+        ├── src/
+        │   ├── app/api/          Next.js API routes
+        │   ├── components/       Dashboard UI and chart components
+        │   └── lib/              TypeScript MPS fallback (browser-only)
+        ├── python_backend/
+        │   ├── MPS_functions_compat.py   Pure-Python MPS + bootstrap MCS
+        │   ├── shibo_mps_bridge.py       Loss matrix builder + MPS runner
+        │   └── run_mps_from_csv.py       Alternate entry point
+        └── public/
+            └── sample_datasets/  VIX and ETT-h1 example CSVs
 ```
 
-## Data format
+## Input format
 
-Upload CSV files with a date or index column and a numeric value column:
+Any CSV with a date or index column and one numeric value column:
 
-```csv
+```
 date,value
-2023-01-01,100.5
-2023-01-02,102.1
+2020-01-02,18.84
+2020-01-03,17.42
 ```
 
-Sample datasets are included in `time-series-dashboard/dashboard/public/sample_datasets/`.
+Minimum ~100 rows for stable results. The sample datasets include 500 rows of synthetic VIX and ETT-style data.
 
 ## Tech stack
 
 | Layer | Tools |
-|-------|-------|
+|---|---|
 | Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| Visualization | Plotly.js |
-| Backend | Python (NumPy, pandas, scikit-learn, statsmodels) |
-| Statistics | R via rpy2 (Model Confidence Set procedure) |
+| Charts | Plotly.js |
+| Python backend | NumPy, pandas, scikit-learn, statsmodels |
+| Algorithm | Pure Python, no R dependency |
 
 ## License
 
-MIT — see [time-series-dashboard/LICENSE](time-series-dashboard/LICENSE).
+MIT. See time-series-dashboard/LICENSE.

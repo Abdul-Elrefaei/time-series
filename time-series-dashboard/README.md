@@ -1,6 +1,6 @@
 # Time Series Dashboard
 
-Web interface for MPS (Model Prediction Sets) analysis based on the work of Shibo Li and Yao Zheng. See the [root README](../README.md) for project overview and attribution.
+Web interface for MPS (Model Prediction Sets) analysis. See the [root README](../README.md) for background, architecture, and attribution.
 
 ## Run locally
 
@@ -10,41 +10,38 @@ npm install
 npm run dev
 ```
 
-The app runs at [http://localhost:3000](http://localhost:3000).
+Opens at http://localhost:3000.
 
-## Backend setup (optional)
+## Python backend
 
-The dashboard can run MPS entirely in the browser. For the full Python/R pipeline:
+The dashboard calls a Python subprocess for the MPS algorithm. Install dependencies once:
 
 ```bash
-cd dashboard/python_backend
-pip install -r requirements.txt
+pip install numpy pandas scikit-learn statsmodels
 ```
 
-Copy `.env.example` to `.env.local` in the `dashboard/` directory and set paths for your machine.
-
-Requirements: Python 3.10+, R 4.x (for rpy2), Node.js 18+.
+Python 3.9+ required. No R required.
 
 ## Usage
 
-1. Open the Upload tab and select a CSV file.
-2. Confirm the detected date and value columns.
-3. Adjust MPS parameters (target miscoverage, window size, model list).
-4. Run analysis and review results in the charts tab.
+1. Go to the Upload tab and select a CSV (date column + numeric value column).
+2. Set the target miscoverage rate (default 0.2 = tolerate being wrong 20% of the time).
+3. Select which models to compare (RF, AR1, AR2).
+4. Click Run MPS Analysis.
+5. Results appear in the MPS Analysis tab:
+   - Current recommendation: which model(s) to use now
+   - Model statistics: how often each model was best
+   - Selection heatmap: how the recommended set changed over time
+   - Miscoverage rate: whether the coverage guarantee is holding
 
 ## API routes
 
-| Route | Description |
-|-------|-------------|
-| `/api/upload` | Save uploaded CSV to server |
-| `/api/shibo-mps` | Run MPS via the Li & Zheng Python/R bridge |
-| `/api/mps` | Run MPS via the Python CSV runner |
-| `/api/original-mps` | Synthetic DGP demo (development only) |
+| Route | What it does |
+|---|---|
+| `/api/upload` | Saves uploaded CSV to `public/uploads/` |
+| `/api/shibo-mps` | Runs the full MPS algorithm via Python |
+| `/api/mps` | Alternate Python entry point |
 
 ## Reference
 
-Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.
-
-## License
-
-MIT
+Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544 (2025).

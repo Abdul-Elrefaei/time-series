@@ -51,7 +51,12 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       const pythonProcess = spawn(pythonBin, [bridgeScriptPath, config], {
         cwd: path.join(process.cwd(), 'python_backend'),
         stdio: ['pipe', 'pipe', 'pipe'],
-        timeout: 300000
+        timeout: 300000,
+        env: {
+          ...process.env,
+          OBJC_DISABLE_INITIALIZE_FORK_SAFETY: 'YES',
+          PYTHONUNBUFFERED: '1',
+        }
       })
 
       let stdout = ''

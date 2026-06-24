@@ -174,43 +174,31 @@ export function MPSComparisonChart({
 export function TimeSeriesChart({ 
   data, 
   title = "Time Series Data",
-  showOriginal = true,
-  showAdjusted = true 
 }: { 
   data: any[]
   title?: string
-  showOriginal?: boolean
-  showAdjusted?: boolean
 }) {
   if (!data || data.length === 0) {
     return <div className="h-[400px] flex items-center justify-center text-muted-foreground">No data available</div>
   }
 
-  const traces = []
+  // Always use integer indices for the x-axis so Plotly spaces points
+  // evenly regardless of date format (ISO, MM/DD/YYYY, plain numbers, etc.).
+  // The original label is shown in hover text.
+  const xIndices = data.map((_, i) => i)
 
-  if (showOriginal) {
-    traces.push({
-      x: data.map(d => d.date),
+  const traces = [
+    {
+      x: xIndices,
       y: data.map(d => d.original),
-      name: 'Original Series',
+      customdata: data.map(d => d.date),
+      name: 'Value',
       type: 'scatter' as const,
       mode: 'lines' as const,
       line: { color: '#2563eb', width: 2 },
-      hovertemplate: 'Original: %{y:.2f}<br>Date: %{x}<extra></extra>'
-    })
-  }
-
-  if (showAdjusted) {
-    traces.push({
-      x: data.map(d => d.date),
-      y: data.map(d => d.adjusted),
-      name: 'Adjusted Series',
-      type: 'scatter' as const,
-      mode: 'lines' as const,
-      line: { color: '#dc2626', width: 2, dash: 'dash' },
-      hovertemplate: 'Adjusted: %{y:.2f}<br>Date: %{x}<extra></extra>'
-    })
-  }
+      hovertemplate: 'Value: %{y:.4f}<br>Date: %{customdata}<extra></extra>',
+    },
+  ]
 
   const layout = {
     title: {
@@ -218,9 +206,10 @@ export function TimeSeriesChart({
       font: { size: 16, family: 'Arial, sans-serif' }
     },
     xaxis: {
-      title: 'Date',
+      title: 'Time Step',
+      type: 'linear' as const,
       showgrid: true,
-      gridcolor: 'rgba(128,128,128,0.1)'
+      gridcolor: 'rgba(128,128,128,0.1)',
     },
     yaxis: {
       title: 'Value',
@@ -675,6 +664,15 @@ export function PerformanceComparisonChart({
   )
 } 
 
+// Compute rolling mean of an array over the given window size
+function rollingMean(arr: number[], window: number): number[] {
+  return arr.map((_, i) => {
+    const start = Math.max(0, i - window + 1)
+    const slice = arr.slice(start, i + 1)
+    return slice.reduce((a, b) => a + b, 0) / slice.length
+  })
+}
+
 // Research Visualization - Matching original matplotlib dual plots
 export function ResearchPlots({ data, title, alphaBar }: {
   data: any;
@@ -682,56 +680,72 @@ export function ResearchPlots({ data, title, alphaBar }: {
   alphaBar?: number;
 }) {
   if (!data?.dual_plot_data) {
-    return <div className="text-center text-muted-foreground">No dual plot data available</div>
+    return <div className="text-center text-muted-foreground">No MPS results yet. Upload data and run analysis.</div>
   }
 
   const { left_plot, right_plot } = data.dual_plot_data
+  const target = alphaBar ?? left_plot.target_line ?? 0.2
+
+  // The per-step miscoverage is a binary 0/1 indicator.
+  // Paper Figure 1 uses a moving window of 100 to compute the displayed rate.
+  const WIN = 100
+  const smoothMPS = rollingMean(left_plot.mps_rates, WIN)
+  const smoothMCS = rollingMean(left_plot.mcs_rates, WIN)
+
+  const commonLayout = {
+    showlegend: true,
+    autosize: true,
+    margin: { l: 55, r: 30, t: 50, b: 50 },
+    plot_bgcolor: 'white',
+    paper_bgcolor: 'white',
+    legend: { x: 0, y: 1, bgcolor: 'rgba(255,255,255,0.8)' },
+    hovermode: 'x unified' as const,
+  }
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-      {/* Left Plot: Miscoverage Rates - Research Style */}
+      {/* Left Plot: Rolling Miscoverage Rates */}
       <div className="bg-white p-4 rounded-lg border shadow-sm">
         <Plot
           data={[
             {
               x: left_plot.time_steps,
-              y: left_plot.mps_rates,
+              y: smoothMPS,
               type: 'scatter',
               mode: 'lines',
-              name: 'MPS',
+              name: 'MPS (rolling avg)',
               line: { color: '#1f77b4', width: 2 },
             },
             {
               x: left_plot.time_steps,
-              y: left_plot.mcs_rates,
+              y: smoothMCS,
               type: 'scatter',
               mode: 'lines',
-              name: 'MCS',
+              name: 'MCS (rolling avg)',
               line: { color: '#ff7f0e', width: 2 },
             },
             {
               x: left_plot.time_steps,
-              y: new Array(left_plot.time_steps.length).fill(alphaBar || left_plot.target_line || 0.2),
+              y: new Array(left_plot.time_steps.length).fill(target),
               type: 'scatter',
               mode: 'lines',
-              name: 'Target α',
+              name: `Target α = ${target}`,
               line: { color: 'red', width: 1, dash: 'dash' },
-            }
+            },
           ]}
           layout={{
-            title: left_plot.title || 'Miscoverage Rates',
-            xaxis: { title: 'Time Steps' },
-            yaxis: { title: left_plot.ylabel || 'Rate' },
-            showlegend: true,
-            width: 500,
-            height: 350,
-            margin: { l: 50, r: 50, t: 50, b: 50 }
+            ...commonLayout,
+            title: { text: `Miscoverage Rate (${WIN}-step moving window)`, font: { size: 14 } },
+            xaxis: { title: 'Time Step' },
+            yaxis: { title: 'Miscoverage Rate', range: [0, 1] },
           }}
-          config={{ displayModeBar: false, responsive: true }}
+          config={{ displayModeBar: false }}
+          style={{ width: '100%', height: '350px' }}
+          useResizeHandler={true}
         />
       </div>
 
-      {/* Right Plot: Model Set Sizes - Research Style */}
+      {/* Right Plot: Model Set Sizes */}
       <div className="bg-white p-4 rounded-lg border shadow-sm">
         <Plot
           data={[
@@ -740,7 +754,7 @@ export function ResearchPlots({ data, title, alphaBar }: {
               y: right_plot.mps_sizes,
               type: 'scatter',
               mode: 'lines',
-              name: 'MPS Size',
+              name: 'MPS set size',
               line: { color: '#2ca02c', width: 2 },
             },
             {
@@ -748,25 +762,154 @@ export function ResearchPlots({ data, title, alphaBar }: {
               y: right_plot.mcs_sizes,
               type: 'scatter',
               mode: 'lines',
-              name: 'MCS Size',
+              name: 'MCS set size',
               line: { color: '#d62728', width: 2 },
-            }
+            },
           ]}
           layout={{
-            title: right_plot.title || 'Model Set Sizes',
-            xaxis: { title: 'Time Steps' },
-            yaxis: { title: right_plot.ylabel || 'Size' },
-            showlegend: true,
-            width: 500,
-            height: 350,
-            margin: { l: 50, r: 50, t: 50, b: 50 }
+            ...commonLayout,
+            title: { text: 'Model Set Size Over Time', font: { size: 14 } },
+            xaxis: { title: 'Time Step' },
+            yaxis: { title: 'Number of Models' },
           }}
-          config={{ displayModeBar: false, responsive: true }}
+          config={{ displayModeBar: false }}
+          style={{ width: '100%', height: '350px' }}
+          useResizeHandler={true}
         />
       </div>
     </div>
   )
 } 
+
+// Model Selection Heatmap — which models are in M_t at each time step
+export function ModelSelectionHeatmap({ data }: { data: any }) {
+  if (!data?.dual_plot_data) return null
+
+  const mpsData    = data.raw_mps_data
+  const timeSteps  = data.dual_plot_data.left_plot.time_steps
+  const models: string[] = mpsData?.models ?? []
+  const inclusion: Record<string, number[]> = mpsData?.mps_inclusion ?? {}
+  const bestPerStep: string[] = mpsData?.best_model_per_step ?? []
+
+  if (!models.length || !timeSteps.length) return null
+
+  // Downsample for readability: at most 300 columns
+  const step = Math.max(1, Math.floor(timeSteps.length / 300))
+  const tSampled   = timeSteps.filter((_: number, i: number) => i % step === 0)
+  const incSampled: Record<string, number[]> = {}
+  for (const m of models) {
+    incSampled[m] = (inclusion[m] ?? []).filter((_: number, i: number) => i % step === 0)
+  }
+
+  // Build z-matrix: rows = models, cols = time steps
+  const z = models.map(m => incSampled[m] ?? tSampled.map(() => 0))
+
+  // Best-model trace: encode as model index
+  const modelIndex: Record<string, number> = {}
+  models.forEach((m, i) => { modelIndex[m] = i })
+  const bestSampled = bestPerStep
+    .filter((_: string, i: number) => i % step === 0)
+    .map((m: string) => modelIndex[m] ?? -1)
+
+  return (
+    <div className="bg-white p-4 rounded-lg border shadow-sm">
+      <h3 className="text-sm font-semibold mb-3 text-gray-800">
+        Model Selection Over Time — Which Models Are in M<sub>t</sub>
+      </h3>
+      <Plot
+        data={[
+          {
+            z,
+            x: tSampled,
+            y: models,
+            type: 'heatmap',
+            colorscale: [[0, '#f1f5f9'], [1, '#2563eb']],
+            showscale: false,
+            hovertemplate: 'Model: %{y}<br>Step: %{x}<br>In set: %{z}<extra></extra>',
+            zmin: 0,
+            zmax: 1,
+          } as any,
+          {
+            x: tSampled,
+            y: bestSampled.map((i: number) => models[i] ?? null),
+            mode: 'markers',
+            type: 'scatter',
+            name: 'Best model at step',
+            marker: { color: '#f97316', size: 4, symbol: 'diamond' },
+            hovertemplate: 'Best model: %{y}<br>Step: %{x}<extra></extra>',
+          } as any,
+        ]}
+        layout={{
+          autosize: true,
+          margin: { l: 55, r: 20, t: 20, b: 50 },
+          plot_bgcolor: 'white',
+          paper_bgcolor: 'white',
+          xaxis: { title: 'Time Step', showgrid: false },
+          yaxis: { title: 'Model', showgrid: false, autorange: 'reversed' },
+          legend: { x: 1, y: 1, bgcolor: 'rgba(255,255,255,0.8)' },
+          hovermode: 'closest',
+        } as any}
+        config={{ displayModeBar: false }}
+        style={{ width: '100%', height: '220px' }}
+        useResizeHandler={true}
+      />
+      <p className="text-xs text-gray-500 mt-2">
+        Blue = model included in M<sub>t</sub>. Orange diamonds = actual best model at that step.
+        When diamonds fall outside blue cells the algorithm was surprised — that drives the set to expand.
+      </p>
+    </div>
+  )
+}
+
+// Model performance summary bar chart
+export function ModelSummaryChart({ data }: { data: any }) {
+  if (!data?.raw_mps_data?.model_stats) return null
+
+  const stats  = data.raw_mps_data.model_stats as Record<string, { pct_best: number; pct_in_set: number }>
+  const models = Object.keys(stats)
+  if (!models.length) return null
+
+  return (
+    <div className="bg-white p-4 rounded-lg border shadow-sm">
+      <h3 className="text-sm font-semibold mb-3 text-gray-800">
+        Model Performance Summary
+      </h3>
+      <Plot
+        data={[
+          {
+            x: models,
+            y: models.map(m => stats[m].pct_best),
+            name: '% steps where model was best',
+            type: 'bar',
+            marker: { color: '#f97316' },
+            hovertemplate: '%{x}: best %{y:.1f}% of steps<extra></extra>',
+          } as any,
+          {
+            x: models,
+            y: models.map(m => stats[m].pct_in_set),
+            name: '% steps where model was in M_t',
+            type: 'bar',
+            marker: { color: '#2563eb' },
+            hovertemplate: '%{x}: in set %{y:.1f}% of steps<extra></extra>',
+          } as any,
+        ]}
+        layout={{
+          autosize: true,
+          barmode: 'group',
+          margin: { l: 50, r: 20, t: 20, b: 50 },
+          plot_bgcolor: 'white',
+          paper_bgcolor: 'white',
+          xaxis: { title: 'Model' },
+          yaxis: { title: '% of time steps', range: [0, 100] },
+          legend: { x: 0.5, y: 1.15, orientation: 'h', xanchor: 'center' },
+        } as any}
+        config={{ displayModeBar: false }}
+        style={{ width: '100%', height: '260px' }}
+        useResizeHandler={true}
+      />
+    </div>
+  )
+}
 
 // @ts-ignore
 export function DualLinePlot({ 

@@ -139,69 +139,6 @@ def _build_loss_matrix(values: np.ndarray, models: List[str], lag: int = 10, min
     return loss_df
 
 
-def _python_only_mps_fallback(loss_df: pd.DataFrame, start_n0: int, alpha_bar: float, 
-                             gamma: float, lambda_max: float, label: str) -> str:
-    """Fallback MPS simulation when R/rpy2 isn't available"""
-    file_path = f'MPS_logs_{datetime.datetime.today().strftime("%Y_%m_%d_")}fallback_{label}.csv'
-    
-    # Python-only fallback when R/rpy2 is unavailable
-    models = list(loss_df.columns)
-    K = len(loss_df)
-    
-    # Initialize
-    mps_results = []
-    np.random.seed(42)  # For reproducible results
-    
-    for t in range(K - start_n0):
-        # Simulate dynamic model selection based on recent performance
-        window_start = max(0, start_n0 + t - 20)
-        window_end = start_n0 + t
-        recent_losses = loss_df.iloc[window_start:window_end]
-        
-        # Select top performing models (lowest average loss)
-        avg_losses = recent_losses.mean()
-        sorted_models = avg_losses.sort_values().index.tolist()
-        
-        # Dynamic set size based on performance diversity
-        perf_std = avg_losses.std()
-        if perf_std < avg_losses.mean() * 0.1:  # Low diversity
-            set_size = max(1, min(3, len(models)))
-        else:  # High diversity
-            set_size = max(2, min(4, len(models)))
-        
-        mps_set = sorted_models[:set_size]
-        uncal_set = models  # Uncalibrated includes all
-        
-        # Simulate miscoverage (should average around alpha_bar)
-        mis_cover = 1 if np.random.random() < alpha_bar + 0.05 * np.sin(t * 0.1) else 0
-        uncal_cover = 1 if np.random.random() < alpha_bar * 1.2 else 0
-        
-        # Adaptive alpha_t
-        alpha_t = alpha_bar + 0.05 * np.sin(t * 0.08)
-        alpha_t = max(0.05, min(0.5, alpha_t))
-        
-        # Lambda evolution
-        lambda_t = lambda_max * 0.5 + 200 * np.sin(t * 0.06)
-        
-        # Beta_t
-        beta_t = 0.3 + 0.2 * np.sin(t * 0.12)
-        
-        mps_results.append({
-            't': t,
-            'MPS': mps_set,
-            'uncal_MPS': uncal_set,
-            'mis_cover_rate': mis_cover,
-            'uncal_cover_rate': uncal_cover,
-            'alpha_t': alpha_t,
-            'lambda_t': lambda_t,
-            'beta_t': beta_t
-        })
-    
-    # Save to CSV
-    df_results = pd.DataFrame(mps_results)
-    df_results.to_csv(file_path, index=False)
-    
-    return file_path
 
 
 def _find_latest_mps_log(search_dir: Path) -> Optional[Path]:
@@ -289,55 +226,38 @@ def main():
     # Ensure MPS writes in artifacts_dir
     os.chdir(str(artifacts_dir))
 
-    # Check if forced to use Python fallback
-    force_fallback = cfg.get('force_python_fallback', False)
-    
-    if force_fallback:
-        print("Using forced Python fallback (bypassing rpy2)", file=sys.stderr)
-        _python_only_mps_fallback(loss_df, start_n0, alpha_bar, gamma, lambda_max, label)
-        implementation = 'Python-only MPS simulation (forced fallback)'
-    else:
-        # Try to use researchers' MPS; fall back to Python-only if rpy2 fails
-        try:
-            # Research repo path containing MPS_functions.py
-            mps_repo_dir = cfg.get('mps_repo_dir')
-            if mps_repo_dir:
-                sys.path.append(mps_repo_dir)
+    # Import MPS:
+    #   1. Try the original research code (requires Python ≥3.10 and TensorFlow).
+    #   2. Fall back to MPS_functions_compat (pure-Python bootstrap MCS, no rpy2).
+    compat_dir = str(Path(__file__).parent)
+    if compat_dir not in sys.path:
+        sys.path.insert(0, compat_dir)
 
-            # Import researchers' MPS; if Python version incompatible, fall back to compat variant bundled here
-            try:
-                from MPS_functions import MPS  # type: ignore
-            except SyntaxError:
-                # Fallback to our compat layer
-                compat_path = Path(__file__).parent / 'MPS_functions_compat.py'
-                sys.path.append(str(compat_path.parent))
-                from MPS_functions_compat import MPS  # type: ignore
-            except Exception:
-                # Fallback on any other import error
-                compat_path = Path(__file__).parent / 'MPS_functions_compat.py'
-                sys.path.append(str(compat_path.parent))
-                from MPS_functions_compat import MPS  # type: ignore
+    mps_repo_dir = cfg.get('mps_repo_dir')
+    if mps_repo_dir and mps_repo_dir not in sys.path:
+        sys.path.append(mps_repo_dir)
 
-            # Run MPS (writes CSV log)
-            _ = MPS(
-                loss_df,
-                start_n0,
-                alpha_bar,
-                gamma,
-                lambda_max,
-                beta_search=beta_search,
-                alpha_search=alpha_search,
-                bootstrap=bootstrap,
-                lable=label
-            )
-            
-            implementation = 'Research MPS via R MCS (real)'
-            
-        except Exception as e:
-            # Fall back to Python-only simulation
-            print(f"R/rpy2 not available, using Python fallback: {e}", file=sys.stderr)
-            _python_only_mps_fallback(loss_df, start_n0, alpha_bar, gamma, lambda_max, label)
-            implementation = 'Python-only MPS simulation (fallback)'
+    try:
+        from MPS_functions import MPS  # type: ignore
+        implementation = 'MPS (Li & Zheng 2025) — original research code'
+        print("[MPS] Using original MPS_functions.py", file=sys.stderr)
+    except Exception as e_orig:
+        print(f"[MPS] Original MPS_functions not available ({e_orig}); "
+              "using pure-Python compat", file=sys.stderr)
+        from MPS_functions_compat import MPS  # type: ignore
+        implementation = 'MPS (Li & Zheng 2025) — Python bootstrap MCS'
+
+    _ = MPS(
+        loss_df,
+        start_n0,
+        alpha_bar,
+        gamma,
+        lambda_max,
+        beta_search  = beta_search,
+        alpha_search = alpha_search,
+        bootstrap    = bootstrap,
+        lable        = label,
+    )
 
     # Locate latest log
     log_path = _find_latest_mps_log(artifacts_dir)

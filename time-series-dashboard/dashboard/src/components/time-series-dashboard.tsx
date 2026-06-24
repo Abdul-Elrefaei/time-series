@@ -15,7 +15,9 @@ import {
   TimeSeriesChart,
   DualLinePlot,
   PerformanceComparisonChart,
-  ResearchPlots
+  ResearchPlots,
+  ModelSelectionHeatmap,
+  ModelSummaryChart,
 } from "@/components/PlotlyCharts"
 
 import { Download, HelpCircle, Moon, Sun, Play, Settings, TrendingUp, BarChart3, AlertTriangle, Target, Layers, Activity, Upload, FileText, Github, BookOpen } from "lucide-react"
@@ -33,72 +35,62 @@ interface TimeSeriesData {
 const parseCSV = (csvText: string) => {
   const lines = csvText.trim().split('\n')
   if (lines.length < 2) throw new Error('CSV must have at least a header and one data row')
-  
+
   const headers = lines[0].split(',').map(h => h.trim().toLowerCase())
-  const data = []
-  
-  // Look for common date and value column names
-  const dateColumns = ['date', 'time', 'timestamp', 'period', 'year', 'month', 'observation_date']
-  const valueColumns = ['value', 'price', 'amount', 'level', 'index', 'rate', 'count', 'ot', 'vixcls']
-  
-  const dateCol = headers.find(h => dateColumns.some(dc => h.includes(dc))) || headers[0]
-  const valueCol = headers.find(h => valueColumns.some(vc => h.includes(vc))) || headers[1]
-  
-  const dateIndex = headers.indexOf(dateCol)
+  const data: any[] = []
+
+  // Identify the x-axis (label) and value columns
+  const labelColumns = ['date', 'time', 'timestamp', 'period', 'year', 'month', 'observation_date']
+  const valueColumns = ['value', 'price', 'amount', 'level', 'rate', 'count', 'ot', 'vixcls']
+
+  // Prefer a recognised label column; fall back to first column
+  const labelCol = headers.find(h => labelColumns.some(lc => h.includes(lc))) || headers[0]
+  // Prefer a recognised value column; avoid re-using the label column; fall back to second column
+  const valueCol =
+    headers.find(h => h !== labelCol && valueColumns.some(vc => h.includes(vc))) ||
+    headers.find(h => h !== labelCol) ||
+    headers[1]
+
+  const labelIndex = headers.indexOf(labelCol)
   const valueIndex = headers.indexOf(valueCol)
-  
-  if (dateIndex === -1 || valueIndex === -1) {
-    throw new Error('Could not identify date and value columns')
+
+  if (labelIndex === -1 || valueIndex === -1) {
+    throw new Error('Could not identify label and value columns')
   }
-  
+
   for (let i = 1; i < lines.length; i++) {
     const row = lines[i].split(',').map(cell => cell.trim())
-    if (row.length >= 2) {
-      const dateStr = row[dateIndex]
-      const valueStr = row[valueIndex]
-      const value = parseFloat(valueStr)
-      
-      if (!isNaN(value) && valueStr !== '') {
-        let parsedDate
-        if (dateStr.includes('-')) {
-          parsedDate = new Date(dateStr)
-        } else if (dateStr.length === 4) {
-          parsedDate = new Date(parseInt(dateStr), 0, 1)
-        } else {
-          parsedDate = new Date(dateStr)
-        }
-        
-        if (!isNaN(parsedDate.getTime())) {
-          data.push({
-            date: dateStr,
-            year: parsedDate.getFullYear(),
-            month: parsedDate.getMonth() + 1,
-            original: value,
-            adjusted: value, // Use original value as-is for CSV data
-            trend: value,
-            seasonal: 0,
-            remainder: 0,
-            forecast: null,
-            upperBound: null,
-            lowerBound: null,
-          })
-        }
-      }
-    }
+    if (row.length < 2) continue
+    const labelStr = row[labelIndex]
+    const valueStr = row[valueIndex]
+    if (!labelStr || !valueStr) continue
+    const value = parseFloat(valueStr)
+    if (isNaN(value)) continue
+
+    data.push({
+      date: labelStr,   // used as x-axis label exactly as it appears in the CSV
+      original: value,
+      trend: value,
+      seasonal: 0,
+      remainder: 0,
+      forecast: null,
+      upperBound: null,
+      lowerBound: null,
+    })
   }
-  
+
   if (data.length === 0) {
-    throw new Error('No valid data rows found')
+    throw new Error('No valid data rows found in CSV')
   }
-  
+
   return {
     data,
     summary: {
       rows: data.length,
-      dateColumn: dateCol,
+      dateColumn: labelCol,
       valueColumn: valueCol,
-      dateRange: data.length > 0 ? `${data[0].date} to ${data[data.length - 1].date}` : 'N/A'
-    }
+      dateRange: `${data[0].date} to ${data[data.length - 1].date}`,
+    },
   }
 }
 
@@ -243,15 +235,15 @@ function TimeSeriesDashboard() {
       setAnalysisMessage('Running MPS analysis with research code...')
       setAnalysisProgress(40)
       addLiveOutput('Initializing research MPS algorithm...', 'code')
-      addLiveOutput('Loading candidate models (RF, AR1-4)...', 'code')
-      addLiveOutput('Setting up R environment with rpy2...', 'code')
+      addLiveOutput('Loading candidate models (RF, AR1, AR2)...', 'code')
+      addLiveOutput('Building prediction loss matrix...', 'code')
       
-      // Step 2: Try Python/R research backend first, then CSV runner, then browser fallback
+      // Step 2: Try Python research backend first, then CSV runner, then browser fallback
       let mpsResult: any
       let usedBackend = false
       
       try {
-        addLiveOutput('Attempting MPS via Python/R research backend...', 'code')
+        addLiveOutput('Attempting MPS via Python research backend...', 'code')
         const shiboResponse = await fetch('/api/shibo-mps', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -272,16 +264,16 @@ function TimeSeriesDashboard() {
         mpsResult = await shiboResponse.json()
         if (mpsResult.success) {
           usedBackend = true
-          addLiveOutput('Using Li & Zheng MPS implementation (Python/R)', 'success')
+          addLiveOutput('Using Li & Zheng MPS implementation (Python)', 'success')
         } else {
           throw new Error(mpsResult.error || 'Research MPS backend failed')
         }
       } catch (shiboError) {
         addLiveOutput(`Research MPS backend unavailable: ${shiboError}`, 'error')
-        addLiveOutput('Falling back to Python/R backend...', 'info')
+        addLiveOutput('Falling back to CSV-based Python backend...', 'info')
         
         try {
-          addLiveOutput('Attempting to use Python/R backend...', 'code')
+          addLiveOutput('Attempting to use CSV Python backend...', 'code')
           const mpsResponse = await fetch('/api/mps', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -309,7 +301,7 @@ function TimeSeriesDashboard() {
           mpsResult = await mpsResponse.json()
           if (mpsResult.success) {
             usedBackend = true
-            addLiveOutput('Using Python/R backend implementation', 'success')
+            addLiveOutput('Using Python backend implementation', 'success')
           } else {
             throw new Error(mpsResult.error || 'Backend failed')
           }
@@ -416,12 +408,16 @@ function TimeSeriesDashboard() {
             ylabel: 'Set Size (Number of Models)'
           }
         },
+        // Pass full raw data for the model-level charts
+        raw_mps_data: mpsData,
         metadata: {
           implementation: mpsResult.data?.implementation || 'MPS via Python backend',
           total_time_steps: mpsData.time_steps?.length || 0,
           target_miscoverage: targetMiscoverage,
           models_used: mpsResult.data?.models || [],
-          execution_time: mpsResult.data?.server_execution_time || 0
+          execution_time: mpsResult.data?.server_execution_time || 0,
+          latest_recommendation: mpsData.latest_recommendation || [],
+          model_stats: mpsData.model_stats || {}
         }
       }
       
@@ -459,12 +455,9 @@ function TimeSeriesDashboard() {
         const result = parseCSV(csvText)
         
         // Transform to match timeSeriesData structure for display
-        const transformedData = result.data.map((item, index) => ({
+        const transformedData = result.data.map((item: any) => ({
           date: item.date,
-          year: item.year,
-          month: item.month,
           original: item.original,
-          adjusted: item.adjusted,
           trend: item.trend,
           seasonal: item.seasonal,
           remainder: item.remainder,
@@ -870,11 +863,89 @@ function TimeSeriesDashboard() {
                 </Card>
               ) : (
                 <div className="space-y-6">
+
+                  {/* Recommendation card — the main answer */}
+                  <Card className="border-blue-200 bg-blue-50">
+                    <CardHeader className="pb-3">
+                      <CardTitle className="text-blue-900 flex items-center gap-2">
+                        <Target className="w-5 h-5" />
+                        Current Model Recommendation
+                      </CardTitle>
+                      <CardDescription className="text-blue-700">
+                        The models MPS selects as the best candidates right now, based on the most recent time window
+                      </CardDescription>
+                    </CardHeader>
+                    <CardContent>
+                      <div className="flex flex-wrap gap-3 mb-4">
+                        {(realMPSData.metadata?.latest_recommendation || []).length > 0
+                          ? (realMPSData.metadata.latest_recommendation as string[]).map((m: string) => (
+                              <Badge key={m} className="text-base px-4 py-2 bg-blue-600 hover:bg-blue-600">
+                                {m}
+                              </Badge>
+                            ))
+                          : <span className="text-muted-foreground text-sm">No recommendation available</span>
+                        }
+                      </div>
+                      <p className="text-xs text-blue-700">
+                        {(realMPSData.metadata?.latest_recommendation || []).length === 1
+                          ? "The algorithm is confident: one model dominates. Use it."
+                          : (realMPSData.metadata?.latest_recommendation || []).length > 1
+                          ? "The algorithm is uncertain between these models — the data is in a regime where no single model clearly dominates. Consider an ensemble."
+                          : ""}
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  {/* Which models were best and how often */}
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <ModelSummaryChart data={realMPSData} />
+
+                    {/* Model stats table */}
+                    <Card>
+                      <CardHeader className="pb-3">
+                        <CardTitle className="text-sm">Model Statistics</CardTitle>
+                        <CardDescription className="text-xs">
+                          How often each model was the true best vs. selected by MPS
+                        </CardDescription>
+                      </CardHeader>
+                      <CardContent>
+                        <div className="space-y-3">
+                          {Object.entries(realMPSData.metadata?.model_stats || {}).map(([model, stats]: [string, any]) => (
+                            <div key={model} className="space-y-1">
+                              <div className="flex justify-between text-sm">
+                                <span className="font-medium">{model}</span>
+                                <span className="text-muted-foreground text-xs">
+                                  Best {stats.pct_best}% · In set {stats.pct_in_set}%
+                                </span>
+                              </div>
+                              <div className="flex gap-1">
+                                <div className="flex-1 bg-gray-100 rounded h-2 overflow-hidden">
+                                  <div className="bg-orange-400 h-2 rounded" style={{ width: `${stats.pct_best}%` }} />
+                                </div>
+                                <div className="flex-1 bg-gray-100 rounded h-2 overflow-hidden">
+                                  <div className="bg-blue-500 h-2 rounded" style={{ width: `${stats.pct_in_set}%` }} />
+                                </div>
+                              </div>
+                              <div className="flex gap-1 text-xs text-muted-foreground">
+                                <span className="flex-1 text-center">orange = best</span>
+                                <span className="flex-1 text-center">blue = in M_t</span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+
+                  {/* Model selection heatmap */}
+                  <ModelSelectionHeatmap data={realMPSData} />
+
+                  {/* Miscoverage + set size */}
                   <Card>
                     <CardHeader>
-                      <CardTitle>MPS Analysis Results</CardTitle>
+                      <CardTitle>Miscoverage Rate & Set Size Over Time</CardTitle>
                       <CardDescription>
-                        {realMPSData.metadata?.implementation}
+                        {realMPSData.metadata?.implementation} · {realMPSData.metadata?.total_time_steps} steps · {(realMPSData.metadata?.execution_time || 0).toFixed(1)}s
                       </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -885,6 +956,7 @@ function TimeSeriesDashboard() {
                       />
                     </CardContent>
                   </Card>
+
                 </div>
               )}
             </TabsContent>

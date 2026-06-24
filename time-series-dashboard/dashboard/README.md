@@ -1,52 +1,52 @@
 # Dashboard Application
 
-Next.js application for the Time Series Dashboard. See the [project README](../../README.md) for context.
+Next.js app for the MPS dashboard. See the [project README](../../README.md) for full context.
 
-## Authors
-
-- MPS algorithm: Shibo Li, Yao Zheng (University of Connecticut)
-- Dashboard: Abdulrahman Elrefaei
+**MPS algorithm:** Shibo Li, Yao Zheng (University of Connecticut)
+**Dashboard:** Abdulrahman Elrefaei
 
 ## Setup
 
 ```bash
 npm install
-npm run dev        # development server on port 3000
-npm run build      # production build
-npm run start      # serve production build
+npm run dev       # dev server, port 3000
+npm run build     # production build
+npm run start     # serve production build
 ```
 
 ## Environment variables
 
-Copy `.env.example` to `.env.local` and adjust for your system:
+Copy `.env.example` to `.env` and adjust if needed:
 
 | Variable | Description | Default |
-|----------|-------------|---------|
-| `MPS_PYTHON` | Python interpreter for backend scripts | `python3` |
-| `MPS_REPO_DIR` | Path to `time-series/MPS` research code | auto-detected relative to repo root |
-| `R_HOME` | R installation path (required for rpy2) | system R |
+|---|---|---|
+| `MPS_PYTHON` | Python interpreter | `python3` |
+| `MPS_REPO_DIR` | Path to research code | auto-detected |
 
-## Key directories
+## Directory layout
 
 ```
 src/
-  app/api/          API routes (mps, shibo-mps, upload)
-  components/       Dashboard UI and Plotly charts
+  app/api/          Next.js API routes (upload, shibo-mps, mps)
+  components/       Dashboard UI (time-series-dashboard.tsx, PlotlyCharts.tsx)
   lib/              TypeScript MPS implementation (browser fallback)
-python_backend/     Python scripts called by API routes
-r_backend/          Synthetic DGP demo bridge
+python_backend/
+  MPS_functions_compat.py   Pure-Python MPS algorithm + bootstrap MCS
+  shibo_mps_bridge.py       Builds loss matrix, runs MPS, returns JSON
+  run_mps_from_csv.py       Alternate entry point
 public/
-  sample_datasets/  Example CSV files for testing
+  sample_datasets/  VIX_sample.csv, ETT_daily_sample.csv (500 rows each)
 ```
 
 ## Input data
 
-CSV with a timestamp or index column and one numeric value column. Minimum ~100 observations recommended for stable MPS results.
+CSV with a timestamp or index column and one numeric value column. At least 100 rows recommended.
 
 ## Dependencies
 
-See `package.json` for frontend packages and `python_backend/requirements.txt` for Python packages.
+Frontend: `package.json`
+Python: `python_backend/requirements.txt`
 
 ## Reference
 
-Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.
+Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544 (2025).

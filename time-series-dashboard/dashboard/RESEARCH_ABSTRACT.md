@@ -1,81 +1,55 @@
 # Model Prediction Sets (MPS)
 
-## Authors
+**Authors:** Shibo Li and Yao Zheng, University of Connecticut
+**Paper:** [Online Conformal Model Selection for Nonstationary Time Series](https://arxiv.org/abs/2506.05544), arXiv:2506.05544 (2025)
+**Dashboard:** Abdulrahman Elrefaei
 
-Shibo Li and Yao Zheng, University of Connecticut.
+---
 
-Paper: [Online Conformal Model Selection for Nonstationary Time Series](https://arxiv.org/abs/2506.05544) (arXiv:2506.05544).
+## What the paper does
 
-Dashboard: Abdulrahman Elrefaei.
+Most model selection methods — AIC, BIC, cross-validation — return a single model and treat it as fixed. This works reasonably well when the data-generating process is stable. When it shifts (financial regime changes, structural breaks, seasonal pattern changes), the chosen model can become badly wrong before enough evidence accumulates to switch.
 
-## Summary
-MPS is an online model selection method for nonstationary time series. It maintains a confidence set of candidate models that covers the best-performing model at each time step with a specified long-run probability, while adapting to regime changes through conformal miscoverage calibration.
+MPS takes a different approach: rather than selecting one model, it maintains a *set* M_t of candidate models at each time step t. The set is guaranteed to contain the true best model with probability at least 1 - alpha_bar in the long run, where alpha_bar is a user-specified target (the paper uses 0.2).
 
-## Methodology
+The set size adapts to current uncertainty. When one model clearly dominates, the set shrinks to size 1. When models are competitive, the set expands to include all plausible candidates.
 
-The MPS algorithm introduces a dynamic framework that:
+## Algorithm
 
-1. **Adaptive Threshold Control**: Implements time-varying significance levels α_t that automatically adjust based on recent miscoverage performance, targeting a user-specified miscoverage rate α̅ (typically 0.2)
+At each time step t, the algorithm does four things:
 
-2. **Online Parameter Updates**: Utilizes gradient-based learning with rate γ to update both the penalty parameter λ_t and selection threshold α_t according to:
-   - λ_t = λ_{t-1} - γλ_max(α̅ - I_t)
-   - Where I_t indicates whether miscoverage occurred at time t
+1. **Compute a Model Confidence Set (MCS)** on the historical loss matrix using a bootstrap T_max statistic (Hansen, Lunde, Nason 2011). This gives a p-value for each model reflecting whether it is significantly worse than the best.
 
-3. **Multi-Model Framework**: Evaluates competing models across diverse classes including:
-   - Autoregressive (AR) models of orders 1-5
-   - Moving Average (MA) models of orders 1-5  
-   - Threshold Autoregressive (TAR) models
-   - Smooth Transition Autoregressive (STAR) models
-   - Markov Switching Autoregressive (MSA) models
-   - Neural Network (NN) architectures
+2. **Compute beta_t** — the largest significance level at which the current step's best model is still in the MCS. A low beta_t means the current winner is a surprise relative to history, which signals the prediction set should be larger.
 
-4. **Conformal Prediction Integration**: Leverages the R-based MCS procedure for robust model set construction while maintaining finite-sample validity guarantees
+3. **Choose alpha_t** by minimizing a penalized objective: set size plus a lambda_t-weighted coverage risk term. The coverage risk term uses recent beta_t values to estimate how likely a given alpha level is to cause miscoverage.
 
-## Data Generating Processes
+4. **Update lambda_t** using a gradient step:
+   ```
+   lambda_{t+1} = max(0, lambda_t - gamma * lambda_max * (alpha_bar - I_t))
+   ```
+   where I_t = 1 if the best model was not in M_t (miscoverage). When miscoverage is below the target, lambda decreases (tighter sets). When above, lambda increases (larger sets). This is the control loop that maintains the coverage guarantee.
 
-The research evaluates performance across multiple nonstationary scenarios:
+## Parameters
 
-- **ARMA-AR Switching**: Alternating between ARMA(1,1) and AR(1) processes with 30 regime changes
-- **TAR Processes**: Threshold models with regime-dependent dynamics
-- **STAR Processes**: Smooth transition models with nonlinear switching
-- **MSA Processes**: Markov-switching with state-dependent parameters  
-- **Neural Network DGPs**: Nonlinear autoregressive networks with complex dependencies
+| Parameter | Default | Description |
+|---|---|---|
+| alpha_bar | 0.2 | Target miscoverage rate |
+| gamma | 0.1 | Lambda learning rate |
+| lambda_max | 2000 | Upper bound on penalty weight |
+| B (bootstrap) | 50 | Bootstrap replications for MCS |
+| start (n_0) | 100 | Steps before MPS begins |
 
-## Technical Implementation
+## Models compared in the dashboard
 
-The system architecture integrates:
+The dashboard builds a loss matrix using one-step-ahead squared prediction errors from:
 
-- **Python Backend**: Core MPS algorithm implementation with R interface via rpy2
-- **R Statistical Computing**: MCS procedure execution for robust model set construction
-- **Interactive Dashboard**: Next.js/React frontend with real-time visualization capabilities
-- **Advanced Visualization**: Plotly.js charts showing miscoverage tracking, model inclusion patterns, and performance comparisons
+- **RF** — Random Forest with 10-lag features
+- **AR1** — AR(1) fitted via OLS on expanding window
+- **AR2** — AR(2) fitted via OLS on expanding window
 
-## Key Contributions
+The original paper evaluates AR, MA, TAR, STAR, MSA, and neural network models on simulated data and real VIX and ETT-h1 datasets.
 
-1. **Theoretical Framework**: First implementation of adaptive conformal prediction for time series model selection with proven coverage guarantees
+## Implementation notes
 
-2. **Empirical Validation**: Comprehensive comparison demonstrating MPS superiority over fixed-threshold methods in maintaining target miscoverage rates across diverse nonstationary environments
-
-3. **Practical Implementation**: Full-featured dashboard enabling researchers to apply MPS methodology to real-world time series datasets
-
-4. **Methodological Innovation**: Novel combination of online learning principles with conformal prediction theory for dynamic model selection
-
-## Results and Impact
-
-The MPS framework demonstrates consistent achievement of target miscoverage rates (α̅ = 0.2) across all tested data-generating processes, while traditional methods show significant deviations from target levels during regime changes. The adaptive nature of MPS enables robust performance in practical applications where nonstationarity characteristics are unknown a priori.
-
-The interactive dashboard facilitates reproducible research and enables practitioners to apply sophisticated model selection techniques without requiring deep expertise in conformal prediction theory. This democratization of advanced statistical methodology represents a significant contribution to the time series analysis community.
-
-## Keywords
-
-Time Series Analysis, Model Selection, Conformal Prediction, Nonstationary Processes, Online Learning, Coverage Control, Model Confidence Sets, Adaptive Algorithms
-
-## Technical Specifications
-
-- **Target Miscoverage**: α̅ = 0.2 (configurable)
-- **Learning Rate**: γ = 0.1 (adaptive)
-- **Maximum Penalty**: λ_max = 2000
-- **Bootstrap Samples**: B = 100 for MCS procedure
-- **Evaluation Window**: Typically 500+ observations for initialization
-
-This research advances the state-of-the-art in time series model selection by providing a principled, adaptive framework that maintains statistical validity under nonstationarity while offering practical implementation through an intuitive dashboard interface. 
+The dashboard uses a pure-Python implementation of the MCS procedure (no R required). The bootstrap T_max statistic is computed with numpy. Results are statistically equivalent to the R `MCSprocedure()` function used in the original paper.
