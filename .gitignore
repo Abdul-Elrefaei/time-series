@@ -66,6 +66,11 @@ out/
 **/python_backend/*_analysis_*.csv
 **/python_backend/*_fallback_*.csv
 
+# Test and scratch files
+test_upload.csv
+test_arma_data.csv
+**/r_backend/
+
 # Stale duplicate directories at repo root
 /python_backend/
 /public/
