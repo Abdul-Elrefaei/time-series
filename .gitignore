@@ -10,7 +10,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -27,6 +26,7 @@ venv/
 venv_mps_source/
 env/
 ENV/
+.venv/
 
 # Node.js
 node_modules/
@@ -55,6 +55,18 @@ Thumbs.db
 .next/
 out/
 
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Runtime artifacts (generated during analysis)
+**/public/uploads/
+**/python_backend/MPS_logs_*.csv
+**/python_backend/*_analysis_*.csv
+**/python_backend/*_fallback_*.csv
+
 # Temporary files
 *.tmp
-*.temp *.sh
+*.temp
+*.sh

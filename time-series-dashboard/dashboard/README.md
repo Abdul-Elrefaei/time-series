@@ -1,47 +1,43 @@
-# Time Series Dashboard
+# Dashboard Application
 
-Dashboard for Model Prediction Sets (MPS) analysis with CSV file uploads.
+Next.js application for the Time Series Dashboard. See the [project README](../../README.md) for context.
 
-## Quick Start
+## Setup
 
 ```bash
 npm install
-npm run dev
+npm run dev        # development server on port 3000
+npm run build      # production build
+npm run start      # serve production build
 ```
 
-Open http://localhost:3000
+## Environment variables
 
-## Key Files
+Copy `.env.example` to `.env.local` and adjust for your system:
 
-- `src/components/time-series-dashboard.tsx` - Main dashboard component
-- `src/lib/mps-algorithm.ts` - MPS algorithm implementation  
-- `src/app/api/mps/route.ts` - API endpoint for analysis
-- `r_backend/original_mps_bridge.py` - Python backend bridge
-- `python_backend/requirements.txt` - Dependencies (numpy, rpy2)
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `MPS_PYTHON` | Python interpreter for backend scripts | `python3` |
+| `MPS_REPO_DIR` | Path to `time-series/MPS` research code | auto-detected relative to repo root |
+| `R_HOME` | R installation path (required for rpy2) | system R |
 
-## Usage
+## Key directories
 
-1. Upload CSV file with time series data
-2. System detects date and value columns
-3. Configure MPS analysis parameters
-4. View results and charts
-
-## Data Format
-
-CSV files with:
-- Date/time column
-- Numeric value column
-
-Example:
-```csv
-date,value
-2023-01-01,100.5
-2023-01-02,102.1
+```
+src/
+  app/api/          API routes (mps, shibo-mps, upload)
+  components/       Dashboard UI and Plotly charts
+  lib/              TypeScript MPS implementation (browser fallback)
+python_backend/     Python scripts called by API routes
+r_backend/          R bridge for simulation endpoints
+public/
+  sample_datasets/  Example CSV files for testing
 ```
 
-## Technology
+## Input data
 
-- Frontend: Next.js, React, TypeScript
-- Charts: Plotly.js  
-- Backend: Python, NumPy
-- Integration: R via rpy2
+CSV with a timestamp or index column and one numeric value column. Minimum ~100 observations recommended for stable MPS results.
+
+## Dependencies
+
+See `package.json` for frontend packages and `python_backend/requirements.txt` for Python packages.

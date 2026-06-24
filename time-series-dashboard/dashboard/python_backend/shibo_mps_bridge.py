@@ -15,16 +15,68 @@ from pathlib import Path
 import tempfile
 import shutil
 
-# Add Shibo's MPS directory to path  
-shibo_mps_path = Path(__file__).parent.parent.parent.parent / "time-series" / "MPS"
+# Add MPS research code to path (override with MPS_REPO_DIR env var)
+_mps_repo = os.environ.get('MPS_REPO_DIR')
+shibo_mps_path = Path(_mps_repo) if _mps_repo else Path(__file__).parent.parent.parent.parent / "time-series" / "MPS"
 sys.path.insert(0, str(shibo_mps_path))
+
+def import_mps_functions():
+    """
+    Selectively import only the functions we need from Shibo's MPS_functions.py
+    to avoid TensorFlow import issues
+    """
+    # Temporarily modify the MPS_functions module to skip TensorFlow
+    import importlib.util
+    import types
+    
+    # Read the original file
+    mps_file_path = shibo_mps_path / "MPS_functions.py"
+    with open(mps_file_path, 'r') as f:
+        content = f.read()
+    
+    # Comment out TensorFlow import and TensorFlow-dependent functions
+    modified_content = content.replace(
+        'import tensorflow as tf', 
+        '# import tensorflow as tf  # Commented out for bridge compatibility'
+    )
+    
+    # Comment out TensorFlow-dependent functions
+    lines = modified_content.split('\n')
+    in_tf_function = False
+    modified_lines = []
+    
+    for line in lines:
+        if line.startswith('def build_decoder_only_transformer'):
+            in_tf_function = True
+            modified_lines.append('# ' + line + '  # TensorFlow function - commented out')
+        elif in_tf_function and line.startswith('def ') and 'transformer' not in line.lower():
+            in_tf_function = False
+            modified_lines.append(line)
+        elif in_tf_function:
+            modified_lines.append('# ' + line if line.strip() else line)
+        else:
+            modified_lines.append(line)
+    
+    modified_content = '\n'.join(modified_lines)
+    
+    # Create a temporary module
+    spec = importlib.util.spec_from_loader("mps_functions_temp", loader=None)
+    module = importlib.util.module_from_spec(spec)
+    
+    # Execute the modified code in the module namespace
+    exec(modified_content, module.__dict__)
+    
+    return module
 
 def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int = 10, start_idx: int = 50):
     """
     Create a loss matrix from CSV data using simple models like AR(1), AR(2), etc.
     Following Shibo's approach but with simpler models for uploaded CSV data.
     """
-    from MPS_functions import create_sequences
+    # Import the modified MPS functions
+    mps_module = import_mps_functions()
+    create_sequences = mps_module.create_sequences
+    
     from sklearn.ensemble import RandomForestRegressor
     
     # Try to import statsmodels, fallback if not available
@@ -34,7 +86,7 @@ def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int
         HAS_STATSMODELS = True
     except ImportError:
         HAS_STATSMODELS = False
-        print("⚠️ Statsmodels not available, using simplified models", file=sys.stderr)
+        print("[shibo-mps] Statsmodels not available, using simplified models", file=sys.stderr)
     
     # Load the data
     df = pd.read_csv(csv_path)
@@ -59,12 +111,12 @@ def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int
         
     Loss_matrix = pd.DataFrame(columns=column_names)
     
-    print(f"🔬 Creating loss matrix with {len(data)} data points", file=sys.stderr)
-    print(f"🔬 Using lag={lag}, starting from index {start_idx}", file=sys.stderr)
+    print(f"[shibo-mps] Creating loss matrix with {len(data)} data points", file=sys.stderr)
+    print(f"[shibo-mps] Using lag={lag}, starting from index {start_idx}", file=sys.stderr)
     
     for t in range(start_idx, y_train.shape[0]):
         if t % 50 == 0:
-            print(f"🔬 Processing time step {t}/{y_train.shape[0]}", file=sys.stderr)
+            print(f"[shibo-mps] Processing time step {t}/{y_train.shape[0]}", file=sys.stderr)
             
         errors = []
         
@@ -120,14 +172,16 @@ def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int
     # Remove rows with NaN values
     Loss_matrix = Loss_matrix.dropna()
     
-    print(f"🔬 Loss matrix created: {Loss_matrix.shape[0]} rows, {Loss_matrix.shape[1]} models", file=sys.stderr)
+    print(f"[shibo-mps] Loss matrix created: {Loss_matrix.shape[0]} rows, {Loss_matrix.shape[1]} models", file=sys.stderr)
     return Loss_matrix
 
 def run_shibo_mps_on_csv(config: dict) -> dict:
     """
     Run Shibo's original MPS algorithm on uploaded CSV data
     """
-    from MPS_functions import MPS
+    # Import the modified MPS functions
+    mps_module = import_mps_functions()
+    MPS = mps_module.MPS
     
     csv_path = config.get('csv_path')
     value_col = config.get('value_col', 'value')
@@ -140,12 +194,12 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
     lag = config.get('lag', 10)
     label = config.get('label', 'dashboard_analysis')
     
-    print(f"🔬 SHIBO-MPS-BRIDGE: Starting analysis on {csv_path}", file=sys.stderr)
-    print(f"🔬 Parameters: α̅={alpha_bar}, γ={gamma}, λ_max={lambda_max}", file=sys.stderr)
+    print(f"[shibo-mps] SHIBO-MPS-BRIDGE: Starting analysis on {csv_path}", file=sys.stderr)
+    print(f"[shibo-mps] Parameters: α̅={alpha_bar}, γ={gamma}, λ_max={lambda_max}", file=sys.stderr)
     
     try:
         # Step 1: Create loss matrix from CSV data
-        print("🔬 Step 1: Creating loss matrix from CSV data", file=sys.stderr)
+        print("[shibo-mps] Step 1: Creating loss matrix from CSV data", file=sys.stderr)
         Loss_matrix = create_loss_matrix_for_csv(csv_path, value_col, lag)
         
         if Loss_matrix.shape[0] < 50:
@@ -157,14 +211,17 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
         Loss_matrix.to_csv(loss_matrix_path, index=False)
         
         # Step 3: Run Shibo's original MPS algorithm
-        print("🔬 Step 2: Running Shibo's original MPS algorithm", file=sys.stderr)
+        print("[shibo-mps] Step 2: Running Shibo's original MPS algorithm", file=sys.stderr)
         
         # Change to temp directory to avoid cluttering
         original_cwd = os.getcwd()
         os.chdir(temp_dir)
         
-        start_idx = max(10, min(50, Loss_matrix.shape[0] // 4))
-        print(f"🔬 Using start index: {start_idx}", file=sys.stderr)
+        # Use a higher start index like Shibo's original (150) but adapt to data size
+        start_idx = max(100, min(150, Loss_matrix.shape[0] // 3))
+        # Adjust bootstrap parameter based on available data
+        adjusted_bootstrap = min(bootstrap, max(5, start_idx // 10))
+        print(f"[shibo-mps] Using start index: {start_idx}, adjusted bootstrap: {adjusted_bootstrap}", file=sys.stderr)
         
         # Call Shibo's MPS function
         MPS_result = MPS(
@@ -175,7 +232,7 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
             lambda_max=lambda_max,
             beta_search=beta_search,
             alpha_search=alpha_search,
-            bootstrap=bootstrap,
+            bootstrap=adjusted_bootstrap,
             lable=label
         )
         
@@ -185,10 +242,10 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
             raise FileNotFoundError("MPS algorithm did not create expected results file")
         
         result_file = result_files[0]
-        print(f"🔬 Reading results from {result_file}", file=sys.stderr)
+        print(f"[shibo-mps] Reading results from {result_file}", file=sys.stderr)
         
         results_df = pd.read_csv(result_file)
-        print(f"🔬 Results loaded: {len(results_df)} time steps", file=sys.stderr)
+        print(f"[shibo-mps] Results loaded: {len(results_df)} time steps", file=sys.stderr)
         
         # Step 5: Convert to dashboard format
         time_steps = results_df['t'].tolist()
@@ -241,7 +298,7 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
         }
         
     except Exception as e:
-        print(f"🔬 ERROR: {str(e)}", file=sys.stderr)
+        print(f"[shibo-mps] ERROR: {str(e)}", file=sys.stderr)
         return {
             'success': False,
             'error': str(e),

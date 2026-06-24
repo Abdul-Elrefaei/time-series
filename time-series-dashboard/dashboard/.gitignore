@@ -8,7 +8,9 @@ out/
 dist/
 
 # Environment files
-.env*
+.env
+.env.local
+.env.*.local
 
 # IDE files
 .vscode/
@@ -25,6 +27,10 @@ npm-debug.log*
 # Cache
 .cache/
 .parcel-cache/
+
+# Runtime artifacts
+public/uploads/
+python_backend/MPS_logs_*.csv
 
 # Temporary files
 *.tmp

@@ -3,7 +3,7 @@ import { spawn, ChildProcessWithoutNullStreams } from 'child_process'
 import path from 'path'
 
 export async function POST(request: NextRequest): Promise<NextResponse> {
-  console.log('🔬 Starting MPS Analysis (Virtual Environment)')
+  console.log('[MPS] Starting analysis')
   try {
     const body = await request.json()
     const {
@@ -21,10 +21,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
 
     const runnerPath = path.join(process.cwd(), 'python_backend', 'run_mps_from_csv.py')
     const artifactsDir = path.join(process.cwd(), 'python_backend')
-    const mpsRepoDir = '/Users/abdulrahmanelrefaei/time-series/time-series/MPS' // Hardcoded path to researchers' repo
-    
-    // Use conda environment Python
-    const condaPython = '/Users/abdulrahmanelrefaei/miniconda3/envs/mps_env/bin/python'
+    const mpsRepoDir = process.env.MPS_REPO_DIR
+      || path.join(process.cwd(), '..', '..', 'time-series', 'MPS')
+
+    const pythonBin = process.env.MPS_PYTHON || 'python3'
 
     const config = JSON.stringify({
       csv_path, timestamp_col, value_col, differencing, data, models, mps_params, lag, min_train, label,
@@ -34,15 +34,11 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     const startTime = Date.now()
 
     return new Promise((resolve) => {
-      // Use Python from conda environment
-      const pythonProcess: ChildProcessWithoutNullStreams = spawn(condaPython, [runnerPath, config], {
+      const pythonProcess: ChildProcessWithoutNullStreams = spawn(pythonBin, [runnerPath, config], {
         cwd: path.join(process.cwd(), 'python_backend'),
         stdio: ['pipe', 'pipe', 'pipe'],
         env: {
           ...process.env,
-          // Use conda environment
-          PATH: `/Users/abdulrahmanelrefaei/miniconda3/envs/mps_env/bin:${process.env.PATH}`,
-          R_HOME: '/Users/abdulrahmanelrefaei/miniconda3/envs/mps_env/lib/R',
           PYTHONPATH: path.join(process.cwd(), 'python_backend'),
           OBJC_DISABLE_INITIALIZE_FORK_SAFETY: 'YES'
         }
@@ -60,7 +56,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
 
       pythonProcess.on('close', (code: number | null) => {
         const executionTime = (Date.now() - startTime) / 1000
-        console.log(`✅ Conda Environment MPS completed in ${executionTime.toFixed(1)}s (exit code: ${code})`)
+        console.log(`[MPS] Completed in ${executionTime.toFixed(1)}s (exit code: ${code})`)
 
         try {
           const parsed = JSON.parse(stdout.trim() || '{}')
@@ -68,21 +64,21 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
             parsed.data = parsed.data || {}
             parsed.data.server_execution_time = executionTime
             parsed.data.api_route = '/api/mps'
-            parsed.data.implementation = parsed.data.implementation || 'Python Virtual Environment MPS'
+            parsed.data.implementation = parsed.data.implementation || 'Python MPS runner'
             parsed.data.api_version = 'venv-v1'
             return resolve(NextResponse.json(parsed))
           }
 
-          console.error('❌ MPS runner error:', parsed.error || `exit code ${code}`)
+          console.error('[MPS] Runner error:', parsed.error || `exit code ${code}`)
           return resolve(NextResponse.json({
             success: false,
             error: parsed.error || `MPS runner failed with exit code ${code}`,
             stderr: stderr.substring(0, 2000),
             stdout_sample: stdout.substring(0, 1000),
-            implementation: 'Python Conda Environment MPS'
+            implementation: 'Python MPS runner'
           }, { status: 500 }))
         } catch (parseError: any) {
-          console.error('❌ Failed to parse MPS runner output:', parseError)
+          console.error('[MPS] Failed to parse runner output:', parseError)
           return resolve(NextResponse.json({
             success: false,
             error: 'Failed to parse MPS results',
@@ -94,7 +90,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       })
 
       pythonProcess.on('error', (error: any) => {
-        console.error('❌ Failed to start MPS runner:', error)
+        console.error('[MPS] Failed to start runner:', error)
         return resolve(NextResponse.json({
           success: false,
           error: 'Failed to start MPS runner',
@@ -103,10 +99,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       })
     })
   } catch (error: any) {
-    console.error('❌ MPS API Error:', error)
+    console.error('[MPS] API error:', error)
     return NextResponse.json({
       success: false,
       error: `MPS API Error: ${error?.message || String(error)}`
     }, { status: 500 })
   }
-} 
+}

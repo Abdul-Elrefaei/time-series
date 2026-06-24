@@ -1,47 +1,21 @@
-# Sample Datasets for MPS Analysis
+# Sample Datasets
 
-This folder contains time series datasets used in Shibo Li's "Online Conformal Model Selection for Nonstationary Time Series" research paper.
+Time series datasets from the MPS research paper (Li et al., arXiv:2506.05544).
 
-## Datasets Available
+## Files
 
-### 1. ETT_daily_sample.csv
-**Source**: ETTh1 (Electricity Transforming Temperature) dataset from the research paper  
-**Type**: Real-world industrial data  
-**Variables**: Oil Temperature (OT) readings from electricity transformers  
-**Time Range**: July 2016 (20 daily observations)  
-**Characteristics**: 
-- Industrial time series with moderate nonstationarity
-- Temperature range: ~21°C to ~36°C
-- Perfect for demonstrating MPS on real industrial data
+### ETT_daily_sample.csv
 
-### 2. VIX_sample.csv
-**Source**: CBOE Volatility Index (VIX) from the research paper  
-**Type**: Real-world financial data  
-**Variables**: Market volatility index values  
-**Time Range**: March-April 2020 (COVID-19 period, 20 observations)  
-**Characteristics**:
-- Financial volatility data with extreme regime changes
-- High nonstationarity during market stress
-- Range: ~34 to ~66 (volatility percentage)
-- Excellent for testing MPS under market turbulence
+Electricity transformer oil temperature (OT) readings from the ETTh1 dataset. Industrial time series with moderate nonstationarity. July 2016, 20 daily observations, range approximately 21–36 C.
 
-## How to Use
+### VIX_sample.csv
 
-1. **Download these CSV files** from your localhost
-2. **Upload to the dashboard** via "Upload Data" tab
-3. **Run MPS Analysis** to see how the algorithm adapts
-4. **Compare results** between different datasets
+CBOE Volatility Index during March–April 2020. Financial data with regime changes during market stress. 20 observations, range approximately 34–66.
 
-## Access Files
+## Usage
 
-Visit your dashboard at http://localhost:3000 and:
-- Go to "Upload Data" tab
-- Click "browse your files" 
-- Navigate to: `public/sample_datasets/`
-- Select either CSV file to upload
+Upload either file through the dashboard Upload tab, or place copies in this directory and reference them locally during development.
 
-## Research Paper Reference
+## Reference
 
-Based on: "Online Conformal Model Selection for Nonstationary Time Series" by Shibo Li, et al. (arXiv:2506.05544)
-
-Perfect for testing your MPS implementation! 🚀
+Li, S. et al. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.

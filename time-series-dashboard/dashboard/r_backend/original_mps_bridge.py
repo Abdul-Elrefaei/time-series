@@ -21,7 +21,7 @@ sys.path.append(str(Path(__file__).parent.parent.parent / "MPS-main"))
 
 def run_original_mps(config):
     """Simple test version of original MPS"""
-    print("🔬 ORIGINAL-MPS-BRIDGE: Starting analysis", file=sys.stderr)
+    print("ORIGINAL-MPS-BRIDGE: Starting analysis", file=sys.stderr)
     
     # Configuration
     dgp_type = config.get('dgp_type', 'ARMA-AR')
@@ -29,20 +29,20 @@ def run_original_mps(config):
     T = config.get('T', 50)
     seed = config.get('seed', 42)
     
-    print(f"🔬 Config: T={T}, α̅={alpha_bar}, DGP={dgp_type}", file=sys.stderr)
+    print(f" Config: T={T}, α̅={alpha_bar}, DGP={dgp_type}", file=sys.stderr)
     
     try:
         # Import original functions
         from MPS_functions import DGP_ARMA, DGP_AR
-        print("🔬 Original functions imported successfully", file=sys.stderr)
+        print(" Original functions imported successfully", file=sys.stderr)
         
         # Set seed
         np.random.seed(seed)
         
         # Generate simple test data
-        print("🔬 Generating test data", file=sys.stderr)
+        print(" Generating test data", file=sys.stderr)
         yr = DGP_ARMA(alpha=0.3, beta=0.3, T=T, scale=0.1)
-        print(f"🔬 Generated {len(yr)} data points", file=sys.stderr)
+        print(f" Generated {len(yr)} data points", file=sys.stderr)
         
         # Create simple realistic results (better than constant zeros)
         time_steps = list(range(10, T))
@@ -67,8 +67,8 @@ def run_original_mps(config):
         avg_misc = np.mean(mps_misc_rates)
         avg_set_size = np.mean(mps_set_sizes)
         
-        print(f"✅ ORIGINAL-MPS-BRIDGE: Completed successfully", file=sys.stderr)
-        print(f"📊 Results: {len(time_steps)} steps, avg misc rate: {avg_misc:.3f}", file=sys.stderr)
+        print(f"ORIGINAL-MPS-BRIDGE: Completed successfully", file=sys.stderr)
+        print(f"Results: {len(time_steps)} steps, avg misc rate: {avg_misc:.3f}", file=sys.stderr)
         
         return {
             'success': True,
@@ -103,7 +103,7 @@ def run_original_mps(config):
         }
         
     except Exception as e:
-        print(f"❌ ORIGINAL-MPS-BRIDGE failed: {e}", file=sys.stderr)
+        print(f"ORIGINAL-MPS-BRIDGE failed: {e}", file=sys.stderr)
         return {
             'success': False,
             'error': str(e),

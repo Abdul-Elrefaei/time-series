@@ -1,12 +1,8 @@
 # Time Series Dashboard
 
-Web dashboard for time series analysis using Model Prediction Sets (MPS) algorithm.
+Web interface for MPS (Model Prediction Sets) analysis. See the [root README](../README.md) for project overview and background.
 
-## Overview
-
-Dashboard for analyzing time series data with adaptive model selection. Users upload CSV files and the system runs MPS analysis for nonstationary data.
-
-## Quick Start
+## Run locally
 
 ```bash
 cd dashboard
@@ -14,30 +10,37 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000
+The app runs at [http://localhost:3000](http://localhost:3000).
 
-## Features
+## Backend setup (optional)
 
-- CSV file upload with automatic data detection
-- MPS algorithm for adaptive model selection
-- Interactive charts with Plotly.js
-- Analysis of AR, MA, TAR, STAR, and Neural Network models
-- Real-time miscoverage tracking
+The dashboard can run MPS entirely in the browser. For the full Python/R pipeline:
+
+```bash
+cd dashboard/python_backend
+pip install -r requirements.txt
+```
+
+Copy `.env.example` to `.env.local` in the `dashboard/` directory and set paths for your machine.
+
+Requirements: Python 3.10+, R 4.x (for rpy2), Node.js 18+.
 
 ## Usage
 
-1. Upload CSV file with time series data
-2. System automatically detects date and value columns
-3. Configure MPS parameters
-4. Run analysis and view results
+1. Open the Upload tab and select a CSV file.
+2. Confirm the detected date and value columns.
+3. Adjust MPS parameters (target miscoverage, window size, model list).
+4. Run analysis and review results in the charts tab.
 
-## Technology
+## API routes
 
-- Frontend: Next.js, React, TypeScript
-- Charts: Plotly.js
-- Backend: Python with NumPy
-- Integration: R via rpy2
+| Route | Description |
+|-------|-------------|
+| `/api/upload` | Save uploaded CSV to server |
+| `/api/shibo-mps` | Run MPS via the research Python bridge |
+| `/api/mps` | Run MPS via the conda/venv Python runner |
+| `/api/original-mps` | Simulation endpoint for synthetic DGPs |
 
 ## License
 
-MIT 
+MIT

@@ -176,7 +176,7 @@ function TimeSeriesDashboard() {
   // Helper function to add live output messages
   const addLiveOutput = (message: string, type: 'info' | 'success' | 'error' | 'code' = 'info') => {
     const timestamp = new Date().toLocaleTimeString()
-    const prefix = type === 'code' ? '🔬' : type === 'success' ? '✅' : type === 'error' ? '❌' : '📊'
+    const prefix = type === 'code' ? '[RUN]' : type === 'success' ? '[OK]' : type === 'error' ? '[ERR]' : '[INFO]'
     setLiveOutput(prev => [...prev, `[${timestamp}] ${prefix} ${message}`])
   }
 
@@ -272,13 +272,13 @@ function TimeSeriesDashboard() {
         mpsResult = await shiboResponse.json()
         if (mpsResult.success) {
           usedBackend = true
-          addLiveOutput('✅ Using Shibo\'s original MPS implementation', 'success')
+          addLiveOutput('Using research MPS implementation', 'success')
         } else {
           throw new Error(mpsResult.error || 'Shibo\'s algorithm failed')
         }
       } catch (shiboError) {
         addLiveOutput(`Shibo's algorithm unavailable: ${shiboError}`, 'error')
-        addLiveOutput('🔄 Falling back to conda environment backend...', 'info')
+        addLiveOutput('Falling back to Python/R backend...', 'info')
         
         try {
           addLiveOutput('Attempting to use Python/R backend...', 'code')
@@ -309,13 +309,13 @@ function TimeSeriesDashboard() {
           mpsResult = await mpsResponse.json()
           if (mpsResult.success) {
             usedBackend = true
-            addLiveOutput('✅ Using Python/R backend implementation', 'success')
+            addLiveOutput('Using Python/R backend implementation', 'success')
           } else {
             throw new Error(mpsResult.error || 'Backend failed')
           }
         } catch (backendError) {
           addLiveOutput(`Backend unavailable: ${backendError}`, 'error')
-          addLiveOutput('🔄 Falling back to browser-based research algorithm...', 'info')
+          addLiveOutput('Falling back to browser-based algorithm...', 'info')
           
           // Use browser-based research MPS algorithm
           setAnalysisMessage('Running browser-based research MPS...')
@@ -359,7 +359,7 @@ function TimeSeriesDashboard() {
             }
           }
           
-          addLiveOutput('✅ Browser-based research algorithm completed', 'success')
+          addLiveOutput('Browser-based algorithm completed', 'success')
         }
       }
       
@@ -428,10 +428,10 @@ function TimeSeriesDashboard() {
       setRealMPSData(processedMPSData)
       addLiveOutput('=== MPS ANALYSIS COMPLETED SUCCESSFULLY ===', 'success')
       addLiveOutput('Results ready for visualization in MPS Analysis tab', 'info')
-      console.log('✅ MPS Analysis completed successfully:', processedMPSData.metadata)
+      console.log('[MPS] Analysis completed:', processedMPSData.metadata)
       
     } catch (error) {
-      console.error('❌ MPS Analysis error:', error)
+      console.error('[MPS] Analysis error:', error)
       setAnalysisMessage(`Analysis failed: ${error instanceof Error ? error.message : 'Unknown error'}`)
       addLiveOutput(`FATAL ERROR: ${error instanceof Error ? error.message : 'Unknown error'}`, 'error')
       
@@ -765,10 +765,10 @@ function TimeSeriesDashboard() {
                                     <div 
                                       key={index} 
                                       className={`mb-1 ${
-                                        line.includes('✅') ? 'text-green-300' : 
-                                        line.includes('❌') ? 'text-red-400' : 
-                                        line.includes('🔬') ? 'text-blue-300' : 
-                                        line.includes('📊') ? 'text-yellow-300' : 
+                                        line.includes('[OK]') ? 'text-green-300' :
+                                        line.includes('[ERR]') ? 'text-red-400' :
+                                        line.includes('[RUN]') ? 'text-blue-300' :
+                                        line.includes('[INFO]') ? 'text-yellow-300' :
                                         'text-green-400'
                                       }`}
                                     >
