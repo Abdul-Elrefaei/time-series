@@ -246,12 +246,12 @@ function TimeSeriesDashboard() {
       addLiveOutput('Loading candidate models (RF, AR1-4)...', 'code')
       addLiveOutput('Setting up R environment with rpy2...', 'code')
       
-      // Step 2: Try Shibo's original algorithm first, then backend, then fallback
+      // Step 2: Try Python/R research backend first, then CSV runner, then browser fallback
       let mpsResult: any
       let usedBackend = false
       
       try {
-        addLiveOutput('Attempting to use Shibo\'s original MPS algorithm...', 'code')
+        addLiveOutput('Attempting MPS via Python/R research backend...', 'code')
         const shiboResponse = await fetch('/api/shibo-mps', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -272,12 +272,12 @@ function TimeSeriesDashboard() {
         mpsResult = await shiboResponse.json()
         if (mpsResult.success) {
           usedBackend = true
-          addLiveOutput('Using research MPS implementation', 'success')
+          addLiveOutput('Using Li & Zheng MPS implementation (Python/R)', 'success')
         } else {
-          throw new Error(mpsResult.error || 'Shibo\'s algorithm failed')
+          throw new Error(mpsResult.error || 'Research MPS backend failed')
         }
       } catch (shiboError) {
-        addLiveOutput(`Shibo's algorithm unavailable: ${shiboError}`, 'error')
+        addLiveOutput(`Research MPS backend unavailable: ${shiboError}`, 'error')
         addLiveOutput('Falling back to Python/R backend...', 'info')
         
         try {
@@ -354,7 +354,7 @@ function TimeSeriesDashboard() {
               alpha_t_values: researchResults.map(r => r.alpha_t),
               lambda_t_values: researchResults.map(r => r.lambda_t),
               models: ['AR1', 'AR2', 'AR3', 'AR4', 'AR5', 'MA1', 'MA2', 'MA3', 'MA4', 'MA5'],
-              implementation: 'Research MPS (Browser TypeScript)',
+              implementation: 'MPS (Browser TypeScript fallback)',
               server_execution_time: 0
             }
           }
@@ -401,7 +401,7 @@ function TimeSeriesDashboard() {
       const processedMPSData = {
         dual_plot_data: {
           left_plot: {
-            title: 'MPS vs MCS Miscoverage Rates (Research Implementation)',
+            title: 'MPS vs MCS Miscoverage Rates',
             mps_rates: mpsData.mps_miscoverage_rate || [],
             mcs_rates: mpsData.mcs_miscoverage_rate || [],
             time_steps: mpsData.time_steps || [],
@@ -409,7 +409,7 @@ function TimeSeriesDashboard() {
             ylabel: 'Miscoverage Rate'
           },
           right_plot: {
-            title: 'MPS vs MCS Model Set Sizes (Research Implementation)',
+            title: 'MPS vs MCS Model Set Sizes',
             mps_sizes: mpsData.mps_set_size || [],
             mcs_sizes: mpsData.mcs_set_size || [],
             time_steps: mpsData.time_steps || [],
@@ -417,7 +417,7 @@ function TimeSeriesDashboard() {
           }
         },
         metadata: {
-          implementation: mpsResult.data?.implementation || 'Research MPS via conda environment',
+          implementation: mpsResult.data?.implementation || 'MPS via Python backend',
           total_time_steps: mpsData.time_steps?.length || 0,
           target_miscoverage: targetMiscoverage,
           models_used: mpsResult.data?.models || [],
@@ -428,8 +428,6 @@ function TimeSeriesDashboard() {
       setRealMPSData(processedMPSData)
       addLiveOutput('=== MPS ANALYSIS COMPLETED SUCCESSFULLY ===', 'success')
       addLiveOutput('Results ready for visualization in MPS Analysis tab', 'info')
-      console.log('[MPS] Analysis completed:', processedMPSData.metadata)
-      
     } catch (error) {
       console.error('[MPS] Analysis error:', error)
       setAnalysisMessage(`Analysis failed: ${error instanceof Error ? error.message : 'Unknown error'}`)
@@ -484,9 +482,6 @@ function TimeSeriesDashboard() {
           value: item.original
         }))
         setUploadedData(mpsData)
-        
-        console.log(`Successfully loaded ${result.summary.rows} data points from ${file.name}`)
-        console.log('First few data points:', transformedData.slice(0, 3))
       } catch (error) {
         console.error(`Error parsing CSV: ${error instanceof Error ? error.message : 'Unknown error'}`)
         setUploadedData(null)
@@ -519,7 +514,7 @@ function TimeSeriesDashboard() {
         <div className="w-64 bg-muted/30 p-6 space-y-6 border-r h-screen overflow-y-auto">
           <div className="space-y-4">
             <h3 className="text-lg font-bold text-foreground">MPS Analysis Dashboard</h3>
-            <p className="text-xs text-muted-foreground">Real data MPS implementation</p>
+            <p className="text-xs text-muted-foreground">Li & Zheng (2025) MPS implementation</p>
           </div>
 
           <div className="space-y-4">
@@ -566,7 +561,7 @@ function TimeSeriesDashboard() {
           <div className="flex justify-between items-center mb-6">
             <div>
               <h1 className="text-3xl font-bold tracking-tight">MPS Analysis Dashboard</h1>
-              <p className="text-muted-foreground">Upload your time series data and run research-grade MPS analysis</p>
+              <p className="text-muted-foreground">Upload time series data and run MPS analysis (Li & Zheng, 2025)</p>
             </div>
             <div className="flex items-center space-x-2">
               <Sun className="h-4 w-4" />
@@ -879,7 +874,7 @@ function TimeSeriesDashboard() {
                     <CardHeader>
                       <CardTitle>MPS Analysis Results</CardTitle>
                       <CardDescription>
-                        Research implementation using {realMPSData.metadata?.implementation}
+                        {realMPSData.metadata?.implementation}
                       </CardDescription>
                     </CardHeader>
                     <CardContent>

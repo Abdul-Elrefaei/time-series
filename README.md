@@ -1,6 +1,6 @@
 # Time Series Dashboard
 
-A web application for analyzing nonstationary time series using Model Prediction Sets (MPS). The dashboard wraps the research implementation from Li et al. ("Online Conformal Model Selection for Nonstationary Time Series") in a browser-based workflow: upload a CSV, configure parameters, and inspect model selection results over time.
+A web application for analyzing nonstationary time series using Model Prediction Sets (MPS). The dashboard provides a browser-based workflow for the algorithm developed by Shibo Li and Yao Zheng (University of Connecticut): upload a CSV, configure parameters, and inspect model selection results over time.
 
 ## Background
 
@@ -9,7 +9,16 @@ Standard model selection methods (AIC, BIC, cross-validation) assume relatively 
 This repository contains:
 
 - **`time-series-dashboard/`** — Next.js web application (frontend, API routes, Python bridges)
-- **`time-series/MPS/`** — Original research code: MPS algorithm, simulation scripts, and benchmark datasets (VIX, ETT)
+- **`time-series/MPS/`** — Research implementation: MPS algorithm, simulation scripts, and benchmark datasets (VIX, ETT)
+
+## Authors and attribution
+
+| Role | Name |
+|------|------|
+| MPS algorithm and research code | Shibo Li, Yao Zheng |
+| Web dashboard | Abdulrahman Elrefaei |
+
+Paper: Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." [arXiv:2506.05544](https://arxiv.org/abs/2506.05544).
 
 ## Features
 
@@ -44,7 +53,7 @@ Set environment variables if needed (see `.env.example` in the dashboard directo
 time-series/
 ├── README.md
 ├── time-series/
-│   └── MPS/                    # Research implementation and datasets
+│   └── MPS/                    # Research implementation (Li & Zheng)
 │       ├── MPS_functions.py
 │       ├── MPS_sim_*.py
 │       └── real_data/
@@ -52,7 +61,7 @@ time-series/
     └── dashboard/
         ├── src/                # Next.js frontend and API routes
         ├── python_backend/     # Python bridges for MPS execution
-        ├── r_backend/            # R integration bridge
+        ├── r_backend/          # Synthetic DGP demo bridge
         └── public/sample_datasets/
 ```
 
@@ -80,7 +89,3 @@ Sample datasets are included in `time-series-dashboard/dashboard/public/sample_d
 ## License
 
 MIT — see [time-series-dashboard/LICENSE](time-series-dashboard/LICENSE).
-
-## Reference
-
-Shibo Li et al., "Online Conformal Model Selection for Nonstationary Time Series", arXiv:2506.05544.

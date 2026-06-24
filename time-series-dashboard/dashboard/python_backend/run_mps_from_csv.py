@@ -144,7 +144,7 @@ def _python_only_mps_fallback(loss_df: pd.DataFrame, start_n0: int, alpha_bar: f
     """Fallback MPS simulation when R/rpy2 isn't available"""
     file_path = f'MPS_logs_{datetime.datetime.today().strftime("%Y_%m_%d_")}fallback_{label}.csv'
     
-    # Create realistic MPS-like results
+    # Python-only fallback when R/rpy2 is unavailable
     models = list(loss_df.columns)
     K = len(loss_df)
     

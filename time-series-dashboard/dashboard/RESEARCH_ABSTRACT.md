@@ -1,12 +1,15 @@
-# Research Abstract: Online Conformal Model Selection for Nonstationary Time Series via Model Prediction Sets (MPS)
+# Model Prediction Sets (MPS)
 
-## Abstract
+## Authors
 
-This research presents a novel approach to model selection for nonstationary time series through the implementation of Model Prediction Sets (MPS), an adaptive conformal prediction framework that maintains target miscoverage control in dynamic environments. Unlike traditional fixed-threshold methods, MPS employs an online learning algorithm that continuously adjusts selection criteria based on observed model performance, addressing the fundamental challenge of maintaining prediction reliability when underlying data-generating processes change over time.
+Shibo Li and Yao Zheng, University of Connecticut.
 
-## Problem Statement
+Paper: [Online Conformal Model Selection for Nonstationary Time Series](https://arxiv.org/abs/2506.05544) (arXiv:2506.05544).
 
-Nonstationary time series present significant challenges for model selection methods that rely on static criteria. Traditional approaches such as Akaike Information Criterion (AIC), Bayesian Information Criterion (BIC), and cross-validation (CV) often fail to maintain consistent coverage properties when applied to time series with regime changes, structural breaks, or evolving dynamics. The Model Confidence Set (MCS) procedure, while more robust, still relies on fixed significance levels that may not be optimal across different phases of nonstationarity.
+Dashboard: Abdulrahman Elrefaei.
+
+## Summary
+MPS is an online model selection method for nonstationary time series. It maintains a confidence set of candidate models that covers the best-performing model at each time step with a specified long-run probability, while adapting to regime changes through conformal miscoverage calibration.
 
 ## Methodology
 

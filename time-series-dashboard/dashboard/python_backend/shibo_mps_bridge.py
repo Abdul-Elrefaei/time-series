@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Shibo's Original MPS Bridge Script
+MPS research bridge for the dashboard.
 
-This script connects the dashboard to Shibo's original MPS implementation.
-It takes uploaded CSV data and runs the real MPS algorithm, not a simulation.
+Connects uploaded CSV data to the MPS implementation from
+Li and Zheng (2025), arXiv:2506.05544.
 """
 
 import sys
@@ -22,8 +22,7 @@ sys.path.insert(0, str(shibo_mps_path))
 
 def import_mps_functions():
     """
-    Selectively import only the functions we need from Shibo's MPS_functions.py
-    to avoid TensorFlow import issues
+    Selectively import MPS_functions.py while skipping TensorFlow-dependent code.
     """
     # Temporarily modify the MPS_functions module to skip TensorFlow
     import importlib.util
@@ -71,7 +70,7 @@ def import_mps_functions():
 def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int = 10, start_idx: int = 50):
     """
     Create a loss matrix from CSV data using simple models like AR(1), AR(2), etc.
-    Following Shibo's approach but with simpler models for uploaded CSV data.
+    Following the research approach with simpler models for uploaded CSV data.
     """
     # Import the modified MPS functions
     mps_module = import_mps_functions()
@@ -177,7 +176,7 @@ def create_loss_matrix_for_csv(csv_path: str, value_col: str = 'value', lag: int
 
 def run_shibo_mps_on_csv(config: dict) -> dict:
     """
-    Run Shibo's original MPS algorithm on uploaded CSV data
+    Run the Li & Zheng MPS algorithm on uploaded CSV data
     """
     # Import the modified MPS functions
     mps_module = import_mps_functions()
@@ -210,20 +209,20 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
         loss_matrix_path = os.path.join(temp_dir, 'temp_loss_matrix.csv')
         Loss_matrix.to_csv(loss_matrix_path, index=False)
         
-        # Step 3: Run Shibo's original MPS algorithm
-        print("[shibo-mps] Step 2: Running Shibo's original MPS algorithm", file=sys.stderr)
+        # Step 3: Run MPS algorithm
+        print("[shibo-mps] Step 2: Running MPS algorithm", file=sys.stderr)
         
         # Change to temp directory to avoid cluttering
         original_cwd = os.getcwd()
         os.chdir(temp_dir)
         
-        # Use a higher start index like Shibo's original (150) but adapt to data size
+        # Use a higher start index from the research code (150) but adapt to data size
         start_idx = max(100, min(150, Loss_matrix.shape[0] // 3))
         # Adjust bootstrap parameter based on available data
         adjusted_bootstrap = min(bootstrap, max(5, start_idx // 10))
         print(f"[shibo-mps] Using start index: {start_idx}, adjusted bootstrap: {adjusted_bootstrap}", file=sys.stderr)
         
-        # Call Shibo's MPS function
+        # Call MPS function from MPS_functions.py
         MPS_result = MPS(
             Loss=Loss_matrix, 
             start=start_idx, 
@@ -291,7 +290,7 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
                 'alpha_t_values': results_df['alpha_t'].tolist(),
                 'lambda_t_values': results_df['lambda_t'].tolist(),
                 'models': Loss_matrix.columns.tolist(),
-                'implementation': "Shibo's Original MPS Algorithm (Python/R)",
+                'implementation': 'MPS (Li & Zheng, Python/R)',
                 'total_timesteps': len(time_steps),
                 'target_miscoverage': alpha_bar
             }
@@ -302,7 +301,7 @@ def run_shibo_mps_on_csv(config: dict) -> dict:
         return {
             'success': False,
             'error': str(e),
-            'details': f"Failed to run Shibo's MPS algorithm: {str(e)}"
+            'details': f"Failed to run MPS algorithm: {str(e)}"
         }
 
 def main():
@@ -314,7 +313,7 @@ def main():
             config_data = sys.stdin.read().strip()
             config = json.loads(config_data) if config_data else {}
         
-        # Run Shibo's MPS algorithm
+        # Run MPS algorithm
         result = run_shibo_mps_on_csv(config)
         
         # Output result as JSON

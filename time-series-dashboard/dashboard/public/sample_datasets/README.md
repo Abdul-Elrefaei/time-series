@@ -1,6 +1,6 @@
 # Sample Datasets
 
-Time series datasets from the MPS research paper (Li et al., arXiv:2506.05544).
+Time series datasets from Li and Zheng (2025), arXiv:2506.05544.
 
 ## Files
 
@@ -14,8 +14,8 @@ CBOE Volatility Index during March–April 2020. Financial data with regime chan
 
 ## Usage
 
-Upload either file through the dashboard Upload tab, or place copies in this directory and reference them locally during development.
+Upload either file through the dashboard Upload tab.
 
 ## Reference
 
-Li, S. et al. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.
+Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.

@@ -2,6 +2,11 @@
 
 Next.js application for the Time Series Dashboard. See the [project README](../../README.md) for context.
 
+## Authors
+
+- MPS algorithm: Shibo Li, Yao Zheng (University of Connecticut)
+- Dashboard: Abdulrahman Elrefaei
+
 ## Setup
 
 ```bash
@@ -29,7 +34,7 @@ src/
   components/       Dashboard UI and Plotly charts
   lib/              TypeScript MPS implementation (browser fallback)
 python_backend/     Python scripts called by API routes
-r_backend/          R bridge for simulation endpoints
+r_backend/          Synthetic DGP demo bridge
 public/
   sample_datasets/  Example CSV files for testing
 ```
@@ -41,3 +46,7 @@ CSV with a timestamp or index column and one numeric value column. Minimum ~100 
 ## Dependencies
 
 See `package.json` for frontend packages and `python_backend/requirements.txt` for Python packages.
+
+## Reference
+
+Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.

@@ -1,6 +1,6 @@
 # Time Series Dashboard
 
-Web interface for MPS (Model Prediction Sets) analysis. See the [root README](../README.md) for project overview and background.
+Web interface for MPS (Model Prediction Sets) analysis based on the work of Shibo Li and Yao Zheng. See the [root README](../README.md) for project overview and attribution.
 
 ## Run locally
 
@@ -37,9 +37,13 @@ Requirements: Python 3.10+, R 4.x (for rpy2), Node.js 18+.
 | Route | Description |
 |-------|-------------|
 | `/api/upload` | Save uploaded CSV to server |
-| `/api/shibo-mps` | Run MPS via the research Python bridge |
-| `/api/mps` | Run MPS via the conda/venv Python runner |
-| `/api/original-mps` | Simulation endpoint for synthetic DGPs |
+| `/api/shibo-mps` | Run MPS via the Li & Zheng Python/R bridge |
+| `/api/mps` | Run MPS via the Python CSV runner |
+| `/api/original-mps` | Synthetic DGP demo (development only) |
+
+## Reference
+
+Li, S. and Zheng, Y. "Online Conformal Model Selection for Nonstationary Time Series." arXiv:2506.05544.
 
 ## License
 
